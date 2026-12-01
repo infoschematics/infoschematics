@@ -1,7 +1,7 @@
 ---
 id: INFOSCHEMATICS-TOOL-151
 area: TOOL
-title: A held group on a closed layer
+title: Held group, closed layer
 status: triage
 blocks: []
 blocked_by: []
