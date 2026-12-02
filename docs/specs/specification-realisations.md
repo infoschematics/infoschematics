@@ -1,6 +1,6 @@
 # Specification realisations — REALISE
 
-Additive specification claims and the user-visible tree used to inspect and highlight their realising elements. Part of the [Specifications corpus](index.md).
+Additive specification claims and the user-visible tree used to inspect and highlight their realising elements. Part of the [Specifications corpus](_index.md).
 
 ## User-observable behaviours
 

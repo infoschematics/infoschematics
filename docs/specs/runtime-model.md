@@ -1,6 +1,6 @@
 # Runtime model — RUNTIME
 
-Framework-neutral derivation and immutable materialisation of typed selection and draft operations. Part of the [Specifications corpus](index.md).
+Framework-neutral derivation and immutable materialisation of typed selection and draft operations. Part of the [Specifications corpus](_index.md).
 
 ## Quality properties
 

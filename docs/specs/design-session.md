@@ -1,6 +1,6 @@
 # Design session — DESIGN
 
-Producer workspace state, selection, hover, editing visibility, inspection, and rendered Studio verification. Part of the [Specifications corpus](index.md).
+Producer workspace state, selection, hover, editing visibility, inspection, and rendered Studio verification. Part of the [Specifications corpus](_index.md).
 
 ## User-observable behaviours
 

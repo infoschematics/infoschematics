@@ -1,6 +1,6 @@
 # Scenes and callouts — SCENE
 
-Activatable Scenes, ordered presentation, Callout placement, custom Callouts, timing, and playback stability. Part of the [Specifications corpus](index.md).
+Activatable Scenes, ordered presentation, Callout placement, custom Callouts, timing, and playback stability. Part of the [Specifications corpus](_index.md).
 
 ## User-observable behaviours
 

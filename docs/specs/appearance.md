@@ -1,6 +1,6 @@
 # Appearance — APPEAR
 
-Authored semantic identity, output-detail policy, shared visual tokens, and accessible renderer parity. Part of the [Specifications corpus](index.md).
+Authored semantic identity, output-detail policy, shared visual tokens, and accessible renderer parity. Part of the [Specifications corpus](_index.md).
 
 ## User-observable behaviours
 

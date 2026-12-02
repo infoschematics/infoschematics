@@ -1,6 +1,6 @@
 # Change management — CHANGE
 
-Atomic drafts, undo, reviewable change sets, consolidation, and selective dropping of pending changes. Part of the [Specifications corpus](index.md).
+Atomic drafts, undo, reviewable change sets, consolidation, and selective dropping of pending changes. Part of the [Specifications corpus](_index.md).
 
 ## User-observable behaviours
 

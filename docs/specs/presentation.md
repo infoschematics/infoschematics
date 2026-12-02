@@ -1,6 +1,6 @@
 # Presentation — PRESENT
 
-Audience-facing focus, filtering, controls, information, viewport use, zoom, pan, and overview navigation. Part of the [Specifications corpus](index.md).
+Audience-facing focus, filtering, controls, information, viewport use, zoom, pan, and overview navigation. Part of the [Specifications corpus](_index.md).
 
 ## User-observable behaviours
 

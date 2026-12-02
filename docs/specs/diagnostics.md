@@ -1,6 +1,6 @@
 # Drawing diagnostics — DRAW
 
-What a valid document still gets wrong about the drawing it describes, reported so a person or an agent can repair one thing at a time. Part of the [Specifications corpus](index.md).
+What a valid document still gets wrong about the drawing it describes, reported so a person or an agent can repair one thing at a time. Part of the [Specifications corpus](_index.md).
 
 Validation answers whether a document is well formed; this answers whether the drawing it describes can be read. Both are needed, and neither substitutes for the other: a document can satisfy every type in the schema and still draw two [Cards](../reference/vocabulary.md#standard-card) on top of each other.
 

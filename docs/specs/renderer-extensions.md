@@ -1,6 +1,6 @@
 # Renderer extensions — EXTEND
 
-Host-provided visual implementations, compatibility, validation, and accessible generic fallbacks. Part of the [Specifications corpus](index.md).
+Host-provided visual implementations, compatibility, validation, and accessible generic fallbacks. Part of the [Specifications corpus](_index.md).
 
 ## User-observable behaviours
 

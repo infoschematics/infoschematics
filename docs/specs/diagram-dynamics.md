@@ -1,6 +1,6 @@
 # Diagram Dynamics — DYNAMIC
 
-Named authored Dynamics, host-owned occurrences, occurrence resolution, and non-motion interpretations. Part of the [Specifications corpus](index.md).
+Named authored Dynamics, host-owned occurrences, occurrence resolution, and non-motion interpretations. Part of the [Specifications corpus](_index.md).
 
 Flow signal occurrences themselves are specified in [Flow signals](flow-signals.md); this area specifies the authored vocabulary a host binds and how an occurrence of it reaches each renderer.
 

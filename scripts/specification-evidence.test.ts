@@ -70,7 +70,7 @@ const method = (verify: string) =>
     .trim()
 
 /** Where the two lines' jobs are written down, quoted into the failures below so a reader is not left guessing. */
-const convention = '`docs/specs/index.md`, "Reading a requirement"'
+const convention = '`docs/specs/_index.md`, "Reading a requirement"'
 
 const isWithdrawn = (block: string) =>
   /^### [A-Z][A-Z-]*-\d+ — .*\(deprecated\)\s*$/.test(block.split('\n', 1)[0] ?? '')

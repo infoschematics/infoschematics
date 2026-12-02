@@ -1,6 +1,6 @@
 # Static rendering — STATIC
 
-Deterministic, accessible, framework-neutral SVG output from the canonical model and View Model. Part of the [Specifications corpus](index.md).
+Deterministic, accessible, framework-neutral SVG output from the canonical model and View Model. Part of the [Specifications corpus](_index.md).
 
 ## User-observable behaviours
 

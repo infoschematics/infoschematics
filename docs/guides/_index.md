@@ -4,7 +4,7 @@ Guides explain **how**. Each one is written for a single audience, and its folde
 
 Neither group is the reader of the public consumer journey, which is Site-owned content under `apps/site/content/` by [ADR-INFOSCHEMATICS-014](../decisions/ADR-INFOSCHEMATICS-014-site-owned-user-guide.md). That journey teaches the product; these guides carry the procedures it does not stop for. Where a guide and the journey cover the same ground, the journey wins for teaching and the guide keeps only what it adds.
 
-Product decisions explain why in [`docs/decisions/`](../decisions/_index.md), Specifications define the accepted contract in [`docs/specs/`](../specs/index.md), and roadmap records track delivery in [`docs/roadmap/`](../roadmap/).
+Product decisions explain why in [`docs/decisions/`](../decisions/_index.md), Specifications define the accepted contract in [`docs/specs/`](../specs/_index.md), and roadmap records track delivery in [`docs/roadmap/`](../roadmap/).
 
 ## Building on Infoschematics
 

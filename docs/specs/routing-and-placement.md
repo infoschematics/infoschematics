@@ -1,6 +1,6 @@
 # Routing and placement — ROUTE
 
-Flow routes, ports, grid rounding, labels, overlays, and Card-internal layout in diagram coordinates. Part of the [Specifications corpus](index.md).
+Flow routes, ports, grid rounding, labels, overlays, and Card-internal layout in diagram coordinates. Part of the [Specifications corpus](_index.md).
 
 ## User-observable behaviours
 

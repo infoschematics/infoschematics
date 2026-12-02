@@ -1,6 +1,6 @@
 # Command-line rendering — CLI
 
-Portable document-to-image behaviour exposed by the published renderer command. Part of the [Specifications corpus](index.md).
+Portable document-to-image behaviour exposed by the published renderer command. Part of the [Specifications corpus](_index.md).
 
 ## User-observable behaviours
 

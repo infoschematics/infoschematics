@@ -1,6 +1,6 @@
 # Authoring — AUTHOR
 
-Canonical document formats, identity, normalisation, validation, and serialisable authoring boundaries. Part of the [Specifications corpus](index.md).
+Canonical document formats, identity, normalisation, validation, and serialisable authoring boundaries. Part of the [Specifications corpus](_index.md).
 
 ## User-observable behaviours
 

@@ -1,6 +1,6 @@
 # Directing — DIRECT
 
-Producer control of Scenes and their containing presentation material. Part of the [Specifications corpus](index.md).
+Producer control of Scenes and their containing presentation material. Part of the [Specifications corpus](_index.md).
 
 ## User-observable behaviours
 

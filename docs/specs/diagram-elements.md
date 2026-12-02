@@ -1,6 +1,6 @@
 # Diagram elements — DIAGRAM
 
-The authored visual elements, geography, ports, containment, Scopes, and safe removal relationships. Part of the [Specifications corpus](index.md).
+The authored visual elements, geography, ports, containment, Scopes, and safe removal relationships. Part of the [Specifications corpus](_index.md).
 
 ## User-observable behaviours
 

@@ -1,6 +1,6 @@
 # Flow signals — SIGNAL
 
-Finite runtime Flow occurrences, replay, cancellation, announcements, and reduced-motion treatment. Part of the [Specifications corpus](index.md).
+Finite runtime Flow occurrences, replay, cancellation, announcements, and reduced-motion treatment. Part of the [Specifications corpus](_index.md).
 
 A host may also reach these occurrences by naming an authored Dynamic rather than a Flow; see [Diagram Dynamics](diagram-dynamics.md).
 
