@@ -1,11 +1,11 @@
 ---
-id: ADR-INFOSCHEMATICS-022
+ki-id: ADR-INFOSCHEMATICS-022
 title: Rasterise with a native resvg binding
 date: 2026-09-15
-status: current
-decision_type: architecture
-decision_type_url: https://knowledgeislands.info/specifications/decision-records/adr
-decision_depends_on: [ADR-INFOSCHEMATICS-017, ADR-INFOSCHEMATICS-010]
+ki-status: current
+ki-decision-type: architecture
+ki-decision-type-url: https://knowledgeislands.info/specifications/decision-records/adr
+ki-decision-depends-on: [ADR-INFOSCHEMATICS-017, ADR-INFOSCHEMATICS-010]
 ---
 
 # ADR-INFOSCHEMATICS-022: Rasterise with a native resvg binding

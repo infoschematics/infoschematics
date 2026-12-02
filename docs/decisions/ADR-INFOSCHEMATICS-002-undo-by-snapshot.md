@@ -1,11 +1,11 @@
 ---
-id: ADR-INFOSCHEMATICS-002
+ki-id: ADR-INFOSCHEMATICS-002
 title: Undo by snapshot
 date: 2026-08-22
-status: current
-decision_type: architecture
-decision_type_url: https://knowledgeislands.info/specifications/decision-records/adr
-decision_depends_on: [ADR-INFOSCHEMATICS-001]
+ki-status: current
+ki-decision-type: architecture
+ki-decision-type-url: https://knowledgeislands.info/specifications/decision-records/adr
+ki-decision-depends-on: [ADR-INFOSCHEMATICS-001]
 ---
 
 # ADR-INFOSCHEMATICS-002: Undo by snapshot

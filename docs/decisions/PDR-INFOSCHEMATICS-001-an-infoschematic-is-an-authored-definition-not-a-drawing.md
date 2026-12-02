@@ -1,11 +1,11 @@
 ---
-id: PDR-INFOSCHEMATICS-001
+ki-id: PDR-INFOSCHEMATICS-001
 title: An Infoschematic is an authored definition, not a drawing
 date: 2026-09-21
-status: current
-decision_type: product
-decision_type_url: https://knowledgeislands.info/specifications/decision-records/pdr
-decision_depends_on: [GDR-INFOSCHEMATICS-001]
+ki-status: current
+ki-decision-type: product
+ki-decision-type-url: https://knowledgeislands.info/specifications/decision-records/pdr
+ki-decision-depends-on: [GDR-INFOSCHEMATICS-001]
 ---
 
 # PDR-INFOSCHEMATICS-001: An Infoschematic is an authored definition, not a drawing

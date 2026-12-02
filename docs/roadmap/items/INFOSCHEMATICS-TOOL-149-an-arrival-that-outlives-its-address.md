@@ -1,13 +1,13 @@
 ---
-id: INFOSCHEMATICS-TOOL-149
-area: TOOL
+ki-id: INFOSCHEMATICS-TOOL-149
+ki-area: TOOL
 title: Arrival outlives its address
-status: triage
-blocks: []
-blocked_by: []
-baseline_ref: null
-created_at: 2026-10-04T20:45:00Z
-updated_at: 2026-10-04T20:45:00Z
+ki-status: triage
+ki-blocks: []
+ki-blocked-by: []
+ki-baseline-ref: null
+ki-created-at: 2026-10-04T20:45:00Z
+ki-updated-at: 2026-10-04T20:45:00Z
 ---
 
 # Arrival outlives its address

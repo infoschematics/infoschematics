@@ -1,11 +1,11 @@
 ---
-id: ADR-INFOSCHEMATICS-042
+ki-id: ADR-INFOSCHEMATICS-042
 title: Share the measurement, never the rule
 date: 2026-09-25
-status: current
-decision_type: architecture
-decision_type_url: https://knowledgeislands.info/specifications/decision-records/adr
-decision_depends_on: [ADR-INFOSCHEMATICS-036]
+ki-status: current
+ki-decision-type: architecture
+ki-decision-type-url: https://knowledgeislands.info/specifications/decision-records/adr
+ki-decision-depends-on: [ADR-INFOSCHEMATICS-036]
 ---
 
 # ADR-INFOSCHEMATICS-042: Share the measurement, never the rule

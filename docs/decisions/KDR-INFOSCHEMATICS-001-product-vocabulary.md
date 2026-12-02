@@ -1,11 +1,11 @@
 ---
-id: KDR-INFOSCHEMATICS-001
+ki-id: KDR-INFOSCHEMATICS-001
 title: Product vocabulary
 date: 2026-09-02
-status: current
-decision_type: knowledge
-decision_type_url: https://knowledgeislands.info/specifications/decision-records/kdr
-decision_depends_on: [PDR-INFOSCHEMATICS-001]
+ki-status: current
+ki-decision-type: knowledge
+ki-decision-type-url: https://knowledgeislands.info/specifications/decision-records/kdr
+ki-decision-depends-on: [PDR-INFOSCHEMATICS-001]
 ---
 
 # KDR-INFOSCHEMATICS-001: Product vocabulary

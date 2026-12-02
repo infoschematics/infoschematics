@@ -1,11 +1,11 @@
 ---
-id: ADR-INFOSCHEMATICS-029
+ki-id: ADR-INFOSCHEMATICS-029
 title: A Diagram host mounts the announcement surface
 date: 2026-09-17
-status: current
-decision_type: architecture
-decision_type_url: https://knowledgeislands.info/specifications/decision-records/adr
-decision_depends_on: [ADR-INFOSCHEMATICS-024, ADR-INFOSCHEMATICS-027]
+ki-status: current
+ki-decision-type: architecture
+ki-decision-type-url: https://knowledgeislands.info/specifications/decision-records/adr
+ki-decision-depends-on: [ADR-INFOSCHEMATICS-024, ADR-INFOSCHEMATICS-027]
 ---
 
 # ADR-INFOSCHEMATICS-029: A Diagram host mounts the announcement surface

@@ -1,11 +1,11 @@
 ---
-id: ADR-INFOSCHEMATICS-040
+ki-id: ADR-INFOSCHEMATICS-040
 title: A document promises what it means and a checker holds it to it
 date: 2026-09-24
-status: current
-decision_type: architecture
-decision_type_url: https://knowledgeislands.info/specifications/decision-records/adr
-decision_depends_on: [PDR-INFOSCHEMATICS-001, ADR-INFOSCHEMATICS-015, ADR-INFOSCHEMATICS-036]
+ki-status: current
+ki-decision-type: architecture
+ki-decision-type-url: https://knowledgeislands.info/specifications/decision-records/adr
+ki-decision-depends-on: [PDR-INFOSCHEMATICS-001, ADR-INFOSCHEMATICS-015, ADR-INFOSCHEMATICS-036]
 ---
 
 # ADR-INFOSCHEMATICS-040: A document promises what it means and a checker holds it to it

@@ -1,15 +1,15 @@
 ---
-id: INFOSCHEMATICS-TOOL-135
-area: TOOL
+ki-id: INFOSCHEMATICS-TOOL-135
+ki-area: TOOL
 title: Where a claim lives
-kind: deliver
-horizon: now
-status: in-progress
-blocks: []
-blocked_by: []
-baseline_ref: a7b186329c71e6f8936ecf9ee652e04c13a16da6
-created_at: 2026-09-23T17:10:00Z
-updated_at: 2026-10-04T14:00:00Z
+ki-kind: deliver
+ki-horizon: now
+ki-status: in-progress
+ki-blocks: []
+ki-blocked-by: []
+ki-baseline-ref: a7b186329c71e6f8936ecf9ee652e04c13a16da6
+ki-created-at: 2026-09-23T17:10:00Z
+ki-updated-at: 2026-10-04T14:00:00Z
 ---
 
 # Where a claim lives
@@ -22,9 +22,9 @@ A reader of `docs/` finds each kind of claim in exactly one instrument, and the 
 
 The Decision Record corpus has just been consolidated: five records that said one thing in two places became two, the serials read as the build narrative, and the index groups the records by the phase they belong to. That work only covered `docs/decisions/`. The documents that sit around it were not looked at, and the same failure mode is likely there for the same reason — a document written beside one feature is rarely revisited when a later feature changes what it describes.
 
-Three specific doubts prompted this record. `docs/reference/related-tools.md` framed two of Archify's choices as "deliberately not worth copying", which describes the wrong relationship: this repository is informed by what adjacent projects have learned and argues every choice it reaches in its own Decision Records. `docs/reference/specification-id-migration.md` recorded a one-time rename that has completed. And `docs/reference/vocabulary.md` is a canonical glossary that may not belong under `reference/` at all — it is published to the public site as "Terminology", it is cited by name from specifications, guides and source, and [KDR-INFOSCHEMATICS-001](../decisions/KDR-INFOSCHEMATICS-001-product-vocabulary.md) already governs it.
+Three specific doubts prompted this record. `docs/reference/related-tools.md` framed two of Archify's choices as "deliberately not worth copying", which describes the wrong relationship: this repository is informed by what adjacent projects have learned and argues every choice it reaches in its own Decision Records. `docs/reference/specification-id-migration.md` recorded a one-time rename that has completed. And `docs/reference/vocabulary.md` is a canonical glossary that may not belong under `reference/` at all — it is published to the public site as "Terminology", it is cited by name from specifications, guides and source, and [KDR-INFOSCHEMATICS-001](../../decisions/KDR-INFOSCHEMATICS-001-product-vocabulary.md) already governs it.
 
-The first two were fixed in the same change that opened this record, because they were corrections rather than questions, and the survey has since moved to `docs/decisions/references/related-tools.md` under [PDR-INFOSCHEMATICS-003](../decisions/PDR-INFOSCHEMATICS-003-adjacent-projects-inform-rather-than-supply.md), which settles what a survey of adjacent projects is for and where it lives. The third is a real question and is the substantial part of the work remaining, together with a read of the design documents and `docs/guides/` against what the product now does.
+The first two were fixed in the same change that opened this record, because they were corrections rather than questions, and the survey has since moved to `docs/decisions/references/related-tools.md` under [PDR-INFOSCHEMATICS-003](../../decisions/PDR-INFOSCHEMATICS-003-adjacent-projects-inform-rather-than-supply.md), which settles what a survey of adjacent projects is for and where it lives. The third is a real question and is the substantial part of the work remaining, together with a read of the design documents and `docs/guides/` against what the product now does.
 
 ## Boundary
 
@@ -164,7 +164,7 @@ Raised on 2026-09-23 while reviewing the consolidated Decision Records, on the o
 
 The vocabulary question is left open deliberately. Folding a glossary into a Decision Record is attractive because it puts the canonical terms with the record that governs them, and wrong for mechanical reasons the record standard makes explicit; but "wrong for mechanical reasons" is worth writing down once rather than re-deriving, which is what this item's review section is for.
 
-The `docs/decisions/references/` pattern was raised on the same day and is the most promising of the four, because it keeps the glossary beside the record that governs it without putting it inside a body that is meant to be rewritten freely. The complication it has to answer is publication: the material in that directory in both precedent repositories is internal evidence, whereas this glossary is a public page the site renders as "Terminology", and a directory whose name tells a reader "supporting evidence for the decisions" is not obviously where a public terminology page belongs. `related-tools.md` had no such complication and has been moved, with [PDR-INFOSCHEMATICS-003](../decisions/PDR-INFOSCHEMATICS-003-adjacent-projects-inform-rather-than-supply.md) recording the general approach to tracking adjacent projects rather than only the placement. Deciding the easy case first was accepted knowingly: the record states the directory holds supporting material for the decisions, which is a claim the glossary has to satisfy on its own terms rather than one the move has already made for it.
+The `docs/decisions/references/` pattern was raised on the same day and is the most promising of the four, because it keeps the glossary beside the record that governs it without putting it inside a body that is meant to be rewritten freely. The complication it has to answer is publication: the material in that directory in both precedent repositories is internal evidence, whereas this glossary is a public page the site renders as "Terminology", and a directory whose name tells a reader "supporting evidence for the decisions" is not obviously where a public terminology page belongs. `related-tools.md` had no such complication and has been moved, with [PDR-INFOSCHEMATICS-003](../../decisions/PDR-INFOSCHEMATICS-003-adjacent-projects-inform-rather-than-supply.md) recording the general approach to tracking adjacent projects rather than only the placement. Deciding the easy case first was accepted knowingly: the record states the directory holds supporting material for the decisions, which is a claim the glossary has to satisfy on its own terms rather than one the move has already made for it.
 
 ### Adoption
 

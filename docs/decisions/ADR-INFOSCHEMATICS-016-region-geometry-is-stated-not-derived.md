@@ -1,11 +1,11 @@
 ---
-id: ADR-INFOSCHEMATICS-016
+ki-id: ADR-INFOSCHEMATICS-016
 title: Region geometry is stated, not derived
 date: 2026-09-13
-status: current
-decision_type: architecture
-decision_type_url: https://knowledgeislands.info/specifications/decision-records/adr
-decision_depends_on: [ADR-INFOSCHEMATICS-003, ADR-INFOSCHEMATICS-006, ADR-INFOSCHEMATICS-011]
+ki-status: current
+ki-decision-type: architecture
+ki-decision-type-url: https://knowledgeislands.info/specifications/decision-records/adr
+ki-decision-depends-on: [ADR-INFOSCHEMATICS-003, ADR-INFOSCHEMATICS-006, ADR-INFOSCHEMATICS-011]
 ---
 
 # ADR-INFOSCHEMATICS-016: Region geometry is stated, not derived

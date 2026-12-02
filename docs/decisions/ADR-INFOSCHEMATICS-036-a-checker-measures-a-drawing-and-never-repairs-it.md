@@ -1,11 +1,11 @@
 ---
-id: ADR-INFOSCHEMATICS-036
+ki-id: ADR-INFOSCHEMATICS-036
 title: A checker measures a drawing and never repairs it
 date: 2026-09-22
-status: current
-decision_type: architecture
-decision_type_url: https://knowledgeislands.info/specifications/decision-records/adr
-decision_depends_on: [ADR-INFOSCHEMATICS-017, ADR-INFOSCHEMATICS-032]
+ki-status: current
+ki-decision-type: architecture
+ki-decision-type-url: https://knowledgeislands.info/specifications/decision-records/adr
+ki-decision-depends-on: [ADR-INFOSCHEMATICS-017, ADR-INFOSCHEMATICS-032]
 ---
 
 # ADR-INFOSCHEMATICS-036: A checker measures a drawing and never repairs it

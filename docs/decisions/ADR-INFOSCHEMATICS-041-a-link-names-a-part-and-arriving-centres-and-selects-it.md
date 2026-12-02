@@ -1,11 +1,11 @@
 ---
-id: ADR-INFOSCHEMATICS-041
+ki-id: ADR-INFOSCHEMATICS-041
 title: A link names a part and arriving centres and selects it
 date: 2026-09-25
-status: current
-decision_type: architecture
-decision_type_url: https://knowledgeislands.info/specifications/decision-records/adr
-decision_depends_on: [ADR-INFOSCHEMATICS-003, ADR-INFOSCHEMATICS-005, ADR-INFOSCHEMATICS-025, ADR-INFOSCHEMATICS-029, ADR-INFOSCHEMATICS-039]
+ki-status: current
+ki-decision-type: architecture
+ki-decision-type-url: https://knowledgeislands.info/specifications/decision-records/adr
+ki-decision-depends-on: [ADR-INFOSCHEMATICS-003, ADR-INFOSCHEMATICS-005, ADR-INFOSCHEMATICS-025, ADR-INFOSCHEMATICS-029, ADR-INFOSCHEMATICS-039]
 ---
 
 # ADR-INFOSCHEMATICS-041: A link names a part and arriving centres and selects it

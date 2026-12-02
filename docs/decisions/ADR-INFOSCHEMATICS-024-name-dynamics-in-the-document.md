@@ -1,11 +1,11 @@
 ---
-id: ADR-INFOSCHEMATICS-024
+ki-id: ADR-INFOSCHEMATICS-024
 title: Name Dynamics in the document
 date: 2026-09-15
-status: current
-decision_type: architecture
-decision_type_url: https://knowledgeislands.info/specifications/decision-records/adr
-decision_depends_on: [ADR-INFOSCHEMATICS-005, ADR-INFOSCHEMATICS-006, ADR-INFOSCHEMATICS-012]
+ki-status: current
+ki-decision-type: architecture
+ki-decision-type-url: https://knowledgeislands.info/specifications/decision-records/adr
+ki-decision-depends-on: [ADR-INFOSCHEMATICS-005, ADR-INFOSCHEMATICS-006, ADR-INFOSCHEMATICS-012]
 ---
 
 # ADR-INFOSCHEMATICS-024: Name Dynamics in the document

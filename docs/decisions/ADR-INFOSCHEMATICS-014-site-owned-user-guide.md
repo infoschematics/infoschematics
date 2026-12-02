@@ -1,11 +1,11 @@
 ---
-id: ADR-INFOSCHEMATICS-014
+ki-id: ADR-INFOSCHEMATICS-014
 title: Site-owned user guide
 date: 2026-09-09
-status: current
-decision_type: architecture
-decision_type_url: https://knowledgeislands.info/specifications/decision-records/adr
-decision_depends_on: [ADR-INFOSCHEMATICS-007]
+ki-status: current
+ki-decision-type: architecture
+ki-decision-type-url: https://knowledgeislands.info/specifications/decision-records/adr
+ki-decision-depends-on: [ADR-INFOSCHEMATICS-007]
 ---
 
 # ADR-INFOSCHEMATICS-014: Site-owned user guide

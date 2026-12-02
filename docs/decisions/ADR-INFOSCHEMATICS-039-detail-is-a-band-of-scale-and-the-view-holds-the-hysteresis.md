@@ -1,11 +1,11 @@
 ---
-id: ADR-INFOSCHEMATICS-039
+ki-id: ADR-INFOSCHEMATICS-039
 title: Detail is a band of scale and the view holds the hysteresis
 date: 2026-09-24
-status: current
-decision_type: architecture
-decision_type_url: https://knowledgeislands.info/specifications/decision-records/adr
-decision_depends_on: [ADR-INFOSCHEMATICS-011, ADR-INFOSCHEMATICS-029]
+ki-status: current
+ki-decision-type: architecture
+ki-decision-type-url: https://knowledgeislands.info/specifications/decision-records/adr
+ki-decision-depends-on: [ADR-INFOSCHEMATICS-011, ADR-INFOSCHEMATICS-029]
 ---
 
 # ADR-INFOSCHEMATICS-039: Detail is a band of scale and the view holds the hysteresis

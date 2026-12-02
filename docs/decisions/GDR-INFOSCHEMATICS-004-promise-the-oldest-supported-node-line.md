@@ -1,11 +1,11 @@
 ---
-id: GDR-INFOSCHEMATICS-004
+ki-id: GDR-INFOSCHEMATICS-004
 title: Promise the oldest supported Node line
 date: 2026-09-15
-status: current
-decision_type: governance
-decision_type_url: https://knowledgeislands.info/specifications/decision-records/gdr
-decision_depends_on: [GDR-INFOSCHEMATICS-003]
+ki-status: current
+ki-decision-type: governance
+ki-decision-type-url: https://knowledgeislands.info/specifications/decision-records/gdr
+ki-decision-depends-on: [GDR-INFOSCHEMATICS-003]
 ---
 
 # GDR-INFOSCHEMATICS-004: Promise the oldest supported Node line

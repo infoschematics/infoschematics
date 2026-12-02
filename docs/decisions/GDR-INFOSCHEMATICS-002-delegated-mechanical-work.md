@@ -1,11 +1,11 @@
 ---
-id: GDR-INFOSCHEMATICS-002
+ki-id: GDR-INFOSCHEMATICS-002
 title: Delegated mechanical work
 date: 2026-08-22
-status: current
-decision_type: governance
-decision_type_url: https://knowledgeislands.info/specifications/decision-records/gdr
-decision_depends_on: [GDR-INFOSCHEMATICS-001]
+ki-status: current
+ki-decision-type: governance
+ki-decision-type-url: https://knowledgeislands.info/specifications/decision-records/gdr
+ki-decision-depends-on: [GDR-INFOSCHEMATICS-001]
 ---
 
 # GDR-INFOSCHEMATICS-002: Delegated mechanical work

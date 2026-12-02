@@ -1,11 +1,11 @@
 ---
-id: ADR-INFOSCHEMATICS-032
+ki-id: ADR-INFOSCHEMATICS-032
 title: An Adapter Card is positioned by what it holds
 date: 2026-09-18
-status: current
-decision_type: architecture
-decision_type_url: https://knowledgeislands.info/specifications/decision-records/adr
-decision_depends_on: [PDR-INFOSCHEMATICS-001]
+ki-status: current
+ki-decision-type: architecture
+ki-decision-type-url: https://knowledgeislands.info/specifications/decision-records/adr
+ki-decision-depends-on: [PDR-INFOSCHEMATICS-001]
 ---
 
 # ADR-INFOSCHEMATICS-032: An Adapter Card is positioned by what it holds

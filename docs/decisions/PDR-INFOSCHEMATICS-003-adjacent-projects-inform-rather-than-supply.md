@@ -1,11 +1,11 @@
 ---
-id: PDR-INFOSCHEMATICS-003
+ki-id: PDR-INFOSCHEMATICS-003
 title: Adjacent projects inform rather than supply
 date: 2026-09-23
-status: current
-decision_type: product
-decision_type_url: https://knowledgeislands.info/specifications/decision-records/pdr
-decision_depends_on: [GDR-INFOSCHEMATICS-001, PDR-INFOSCHEMATICS-001]
+ki-status: current
+ki-decision-type: product
+ki-decision-type-url: https://knowledgeislands.info/specifications/decision-records/pdr
+ki-decision-depends-on: [GDR-INFOSCHEMATICS-001, PDR-INFOSCHEMATICS-001]
 ---
 
 # PDR-INFOSCHEMATICS-003: Adjacent projects inform rather than supply
@@ -30,6 +30,6 @@ Two failure modes follow from that, and both had already appeared. The first is 
 
 The survey stays honest about its purpose, and a reader who meets an entry knows they are reading evidence rather than a plan. Comparisons that would otherwise accumulate inside records, guides and roadmap items have one address, so removing a project or correcting an entry is one edit.
 
-The directory gives the repository a place to put durable supporting material of any kind without expanding the Decision Record collection itself, and the index in [the decision-record README](README.md) says the directory exists without listing its contents among the records.
+The directory gives the repository a place to put durable supporting material of any kind without expanding the Decision Record collection itself, and the index in [the decision-record README](_index.md) says the directory exists without listing its contents among the records.
 
 The cost is a small discipline at authoring time: a comparison is not an argument, so a record citing one still has to say, in its own words, what follows for this product.

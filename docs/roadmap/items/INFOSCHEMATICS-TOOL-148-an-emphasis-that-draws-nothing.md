@@ -1,13 +1,13 @@
 ---
-id: INFOSCHEMATICS-TOOL-148
-area: TOOL
+ki-id: INFOSCHEMATICS-TOOL-148
+ki-area: TOOL
 title: An emphasis drawing nothing
-status: triage
-blocks: []
-blocked_by: []
-baseline_ref: null
-created_at: 2026-10-04T12:34:00Z
-updated_at: 2026-10-04T12:34:00Z
+ki-status: triage
+ki-blocks: []
+ki-blocked-by: []
+ki-baseline-ref: null
+ki-created-at: 2026-10-04T12:34:00Z
+ki-updated-at: 2026-10-04T12:34:00Z
 ---
 
 # An emphasis drawing nothing
@@ -20,7 +20,7 @@ An emphasised Overlay Graphic in the interactive Canvas shows the finite outline
 
 Validation accepts an `emphasise-elements` Dynamic naming an Overlay Graphic, because Overlays are among the Diagram's addressable elements in `packages/domain-core/src/model.ts`. Still output outlines a Graphic that states its bounds: `packages/render-svg/src/index.ts` gives it the shared box perimeter in its emphasis shapes. The interactive Canvas draws Overlay Graphics, but its emphasis geometry in `packages/view-canvas/src/InfoschematicDiagram.tsx` holds entries for Regions, Cards, Points and Flows only, so the same occurrence draws nothing there.
 
-[ADR-INFOSCHEMATICS-027](../decisions/ADR-INFOSCHEMATICS-027-author-what-an-emphasis-means-not-how-it-is-played.md) says every geometry not offered a travelling mark falls back to the finite outline rather than drawing nothing, and that a Graphic is offered no mark. The Canvas therefore falls short of the record's fallback rule, and the two renderers disagree about an element both of them draw.
+[ADR-INFOSCHEMATICS-027](../../decisions/ADR-INFOSCHEMATICS-027-author-what-an-emphasis-means-not-how-it-is-played.md) says every geometry not offered a travelling mark falls back to the finite outline rather than drawing nothing, and that a Graphic is offered no mark. The Canvas therefore falls short of the record's fallback rule, and the two renderers disagree about an element both of them draw.
 
 ## Boundary
 

@@ -1,11 +1,11 @@
 ---
-id: ADR-INFOSCHEMATICS-034
+ki-id: ADR-INFOSCHEMATICS-034
 title: A Scene cues a Dynamic, and a View owns the cadence
 date: 2026-09-18
-status: current
-decision_type: architecture
-decision_type_url: https://knowledgeislands.info/specifications/decision-records/adr
-decision_depends_on: [ADR-INFOSCHEMATICS-024]
+ki-status: current
+ki-decision-type: architecture
+ki-decision-type-url: https://knowledgeislands.info/specifications/decision-records/adr
+ki-decision-depends-on: [ADR-INFOSCHEMATICS-024]
 ---
 
 # ADR-INFOSCHEMATICS-034: A Scene cues a Dynamic, and a View owns the cadence

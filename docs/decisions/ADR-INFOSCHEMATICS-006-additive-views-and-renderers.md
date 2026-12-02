@@ -1,11 +1,11 @@
 ---
-id: ADR-INFOSCHEMATICS-006
+ki-id: ADR-INFOSCHEMATICS-006
 title: Additive views and renderers
 date: 2026-09-02
-status: current
-decision_type: architecture
-decision_type_url: https://knowledgeislands.info/specifications/decision-records/adr
-decision_depends_on: [ADR-INFOSCHEMATICS-004, ADR-INFOSCHEMATICS-005]
+ki-status: current
+ki-decision-type: architecture
+ki-decision-type-url: https://knowledgeislands.info/specifications/decision-records/adr
+ki-decision-depends-on: [ADR-INFOSCHEMATICS-004, ADR-INFOSCHEMATICS-005]
 ---
 
 # ADR-INFOSCHEMATICS-006: Additive views and renderers

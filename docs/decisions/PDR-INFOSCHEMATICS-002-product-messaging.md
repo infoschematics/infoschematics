@@ -1,11 +1,11 @@
 ---
-id: PDR-INFOSCHEMATICS-002
+ki-id: PDR-INFOSCHEMATICS-002
 title: Product messaging
 date: 2026-09-21
-status: current
-decision_type: product
-decision_type_url: https://knowledgeislands.info/specifications/decision-records/pdr
-decision_depends_on: [PDR-INFOSCHEMATICS-001, KDR-INFOSCHEMATICS-001]
+ki-status: current
+ki-decision-type: product
+ki-decision-type-url: https://knowledgeislands.info/specifications/decision-records/pdr
+ki-decision-depends-on: [PDR-INFOSCHEMATICS-001, KDR-INFOSCHEMATICS-001]
 ---
 
 # PDR-INFOSCHEMATICS-002: Product messaging

@@ -1,11 +1,11 @@
 ---
-id: ADR-INFOSCHEMATICS-003
+ki-id: ADR-INFOSCHEMATICS-003
 title: Authored identity codes
 date: 2026-08-22
-status: current
-decision_type: architecture
-decision_type_url: https://knowledgeislands.info/specifications/decision-records/adr
-decision_depends_on: [PDR-INFOSCHEMATICS-001]
+ki-status: current
+ki-decision-type: architecture
+ki-decision-type-url: https://knowledgeislands.info/specifications/decision-records/adr
+ki-decision-depends-on: [PDR-INFOSCHEMATICS-001]
 ---
 
 # ADR-INFOSCHEMATICS-003: Authored identity codes

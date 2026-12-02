@@ -1,11 +1,11 @@
 ---
-id: GDR-INFOSCHEMATICS-005
+ki-id: GDR-INFOSCHEMATICS-005
 title: Name commands by owner, then subject, then verb
 date: 2026-09-23
-status: current
-decision_type: governance
-decision_type_url: https://knowledgeislands.info/specifications/decision-records/gdr
-decision_depends_on: [ADR-INFOSCHEMATICS-017]
+ki-status: current
+ki-decision-type: governance
+ki-decision-type-url: https://knowledgeislands.info/specifications/decision-records/gdr
+ki-decision-depends-on: [ADR-INFOSCHEMATICS-017]
 ---
 
 # GDR-INFOSCHEMATICS-005: Name commands by owner, then subject, then verb

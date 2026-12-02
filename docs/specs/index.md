@@ -1,6 +1,6 @@
 # Specifications
 
-This corpus states the accepted user-observable behaviour and quality properties of Infoschematics. Decisions explain why in [`docs/decisions/`](../decisions/README.md), guides explain how in [`docs/guides/`](../guides/README.md), and roadmap records track delivery in [`docs/roadmap/`](../roadmap/).
+This corpus states the accepted user-observable behaviour and quality properties of Infoschematics. Decisions explain why in [`docs/decisions/`](../decisions/_index.md), guides explain how in [`docs/guides/`](../guides/_index.md), and roadmap records track delivery in [`docs/roadmap/`](../roadmap/).
 
 ## Reading a requirement
 

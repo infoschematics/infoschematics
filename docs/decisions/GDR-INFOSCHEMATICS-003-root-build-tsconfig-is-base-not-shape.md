@@ -1,11 +1,11 @@
 ---
-id: GDR-INFOSCHEMATICS-003
+ki-id: GDR-INFOSCHEMATICS-003
 title: Root build tsconfig is base, not shape
 date: 2026-09-04
-status: current
-decision_type: governance
-decision_type_url: https://knowledgeislands.info/specifications/decision-records/gdr
-decision_depends_on: [ADR-INFOSCHEMATICS-010]
+ki-status: current
+ki-decision-type: governance
+ki-decision-type-url: https://knowledgeislands.info/specifications/decision-records/gdr
+ki-decision-depends-on: [ADR-INFOSCHEMATICS-010]
 ---
 
 # GDR-INFOSCHEMATICS-003: Root build tsconfig is base, not shape

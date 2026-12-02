@@ -1,24 +1,24 @@
 ---
-id: INFOSCHEMATICS-TOOL-151
-area: TOOL
+ki-id: INFOSCHEMATICS-TOOL-151
+ki-area: TOOL
 title: Held group, closed layer
-status: triage
-blocks: []
-blocked_by: []
-baseline_ref: null
-created_at: 2026-11-01T23:02:00Z
-updated_at: 2026-11-01T23:02:00Z
+ki-status: triage
+ki-blocks: []
+ki-blocked-by: []
+ki-baseline-ref: null
+ki-created-at: 2026-11-01T23:02:00Z
+ki-updated-at: 2026-11-01T23:02:00Z
 ---
 
 # A held group on a closed layer
 
 ## Goal
 
-Studio's rendered suite proves that closing an interaction layer releases a whole held group, not just its anchor, so the composition of `DESIGN-020` with `DESIGN-018` that the [Composition specification](../specs/composition.md) states has a rendered case of its own.
+Studio's rendered suite proves that closing an interaction layer releases a whole held group, not just its anchor, so the composition of `DESIGN-020` with `DESIGN-018` that the [Composition specification](../../specs/composition.md) states has a rendered case of its own.
 
 ## Context
 
-The Gaps section of [the Composition specification](../specs/composition.md) records that the composition holds on the rendered surface — a held group of three released exactly as a single selection does when its layer closed — but that the clause stating it has no rendered case of its own, and that the case belongs to `DESIGN-015`'s matrix in [the design-session specification](../specs/design-session.md).
+The Gaps section of [the Composition specification](../../specs/composition.md) records that the composition holds on the rendered surface — a held group of three released exactly as a single selection does when its layer closed — but that the clause stating it has no rendered case of its own, and that the case belongs to `DESIGN-015`'s matrix in [the design-session specification](../../specs/design-session.md).
 
 A draft of that case was written by an agent worktree around `INFOSCHEMATICS-TOOL-126` and `INFOSCHEMATICS-TOOL-057`, and survived only in the work-in-progress commit `cec8c02d` ("wip: preserve uncommitted worktree changes before estate reshape") on the branch `worktree-agent-abd13720a30e3e0ad`, as `packages/view-studio/src/app/App.compositions.browser.test.tsx`. It was never run in review. The branch was deleted on 2026-11-01 under Kris's decision BRANCH-INFOSCHEMATICS a), so the draft is quoted in full under Discussion. Its second case, a Dynamic played from Studio's Dynamics bank marking a Point, overlaps the Point emphasis coverage `INFOSCHEMATICS-TOOL-126` landed on main; whether the bank-driven path is already covered is to be checked rather than assumed.
 

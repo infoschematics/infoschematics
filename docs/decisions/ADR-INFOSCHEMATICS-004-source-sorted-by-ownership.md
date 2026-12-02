@@ -1,11 +1,11 @@
 ---
-id: ADR-INFOSCHEMATICS-004
+ki-id: ADR-INFOSCHEMATICS-004
 title: Source sorted by ownership
 date: 2026-09-02
-status: current
-decision_type: architecture
-decision_type_url: https://knowledgeislands.info/specifications/decision-records/adr
-decision_depends_on: [PDR-INFOSCHEMATICS-001, KDR-INFOSCHEMATICS-001]
+ki-status: current
+ki-decision-type: architecture
+ki-decision-type-url: https://knowledgeislands.info/specifications/decision-records/adr
+ki-decision-depends-on: [PDR-INFOSCHEMATICS-001, KDR-INFOSCHEMATICS-001]
 ---
 
 # ADR-INFOSCHEMATICS-004: Source sorted by ownership

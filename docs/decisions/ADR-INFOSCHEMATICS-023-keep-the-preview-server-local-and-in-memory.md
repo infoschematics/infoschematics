@@ -1,11 +1,11 @@
 ---
-id: ADR-INFOSCHEMATICS-023
+ki-id: ADR-INFOSCHEMATICS-023
 title: Keep the preview server local and in memory
 date: 2026-09-15
-status: current
-decision_type: architecture
-decision_type_url: https://knowledgeislands.info/specifications/decision-records/adr
-decision_depends_on: [ADR-INFOSCHEMATICS-017]
+ki-status: current
+ki-decision-type: architecture
+ki-decision-type-url: https://knowledgeislands.info/specifications/decision-records/adr
+ki-decision-depends-on: [ADR-INFOSCHEMATICS-017]
 ---
 
 # ADR-INFOSCHEMATICS-023: Keep the preview server local and in memory

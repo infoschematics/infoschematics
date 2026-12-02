@@ -1,11 +1,11 @@
 ---
-id: ADR-INFOSCHEMATICS-019
+ki-id: ADR-INFOSCHEMATICS-019
 title: Preserve authored source through validated edits
 date: 2026-09-14
-status: current
-decision_type: architecture
-decision_type_url: https://knowledgeislands.info/specifications/decision-records/adr
-decision_depends_on: [ADR-INFOSCHEMATICS-005, ADR-INFOSCHEMATICS-013]
+ki-status: current
+ki-decision-type: architecture
+ki-decision-type-url: https://knowledgeislands.info/specifications/decision-records/adr
+ki-decision-depends-on: [ADR-INFOSCHEMATICS-005, ADR-INFOSCHEMATICS-013]
 ---
 
 # ADR-INFOSCHEMATICS-019: Preserve authored source through validated edits

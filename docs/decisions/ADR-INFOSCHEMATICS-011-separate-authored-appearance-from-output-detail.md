@@ -1,11 +1,11 @@
 ---
-id: ADR-INFOSCHEMATICS-011
+ki-id: ADR-INFOSCHEMATICS-011
 title: Separate authored appearance from output detail
 date: 2026-09-03
-status: current
-decision_type: architecture
-decision_type_url: https://knowledgeislands.info/specifications/decision-records/adr
-decision_depends_on: [ADR-INFOSCHEMATICS-001, ADR-INFOSCHEMATICS-006]
+ki-status: current
+ki-decision-type: architecture
+ki-decision-type-url: https://knowledgeislands.info/specifications/decision-records/adr
+ki-decision-depends-on: [ADR-INFOSCHEMATICS-001, ADR-INFOSCHEMATICS-006]
 ---
 
 # ADR-INFOSCHEMATICS-011: Separate authored appearance from output detail

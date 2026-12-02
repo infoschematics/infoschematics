@@ -1,11 +1,11 @@
 ---
-id: ADR-INFOSCHEMATICS-020
+ki-id: ADR-INFOSCHEMATICS-020
 title: Generate example exports from authored YAML
 date: 2026-09-15
-status: current
-decision_type: architecture
-decision_type_url: https://knowledgeislands.info/specifications/decision-records/adr
-decision_depends_on: [ADR-INFOSCHEMATICS-008, ADR-INFOSCHEMATICS-013, ADR-INFOSCHEMATICS-019]
+ki-status: current
+ki-decision-type: architecture
+ki-decision-type-url: https://knowledgeislands.info/specifications/decision-records/adr
+ki-decision-depends-on: [ADR-INFOSCHEMATICS-008, ADR-INFOSCHEMATICS-013, ADR-INFOSCHEMATICS-019]
 ---
 
 # ADR-INFOSCHEMATICS-020: Generate example exports from authored YAML

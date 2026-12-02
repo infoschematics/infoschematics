@@ -1,11 +1,11 @@
 ---
-id: ADR-INFOSCHEMATICS-021
+ki-id: ADR-INFOSCHEMATICS-021
 title: Keep example packages copyable rather than published
 date: 2026-09-15
-status: current
-decision_type: architecture
-decision_type_url: https://knowledgeislands.info/specifications/decision-records/adr
-decision_depends_on: [ADR-INFOSCHEMATICS-010, ADR-INFOSCHEMATICS-020]
+ki-status: current
+ki-decision-type: architecture
+ki-decision-type-url: https://knowledgeislands.info/specifications/decision-records/adr
+ki-decision-depends-on: [ADR-INFOSCHEMATICS-010, ADR-INFOSCHEMATICS-020]
 ---
 
 # ADR-INFOSCHEMATICS-021: Keep example packages copyable rather than published

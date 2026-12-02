@@ -1,11 +1,11 @@
 ---
-id: ADR-INFOSCHEMATICS-037
+ki-id: ADR-INFOSCHEMATICS-037
 title: A palette belongs to a colour scheme, not an outlet
 date: 2026-09-25
-status: current
-decision_type: architecture
-decision_type_url: https://knowledgeislands.info/specifications/decision-records/adr
-decision_depends_on: [ADR-INFOSCHEMATICS-005, ADR-INFOSCHEMATICS-011, ADR-INFOSCHEMATICS-022, ADR-INFOSCHEMATICS-031]
+ki-status: current
+ki-decision-type: architecture
+ki-decision-type-url: https://knowledgeislands.info/specifications/decision-records/adr
+ki-decision-depends-on: [ADR-INFOSCHEMATICS-005, ADR-INFOSCHEMATICS-011, ADR-INFOSCHEMATICS-022, ADR-INFOSCHEMATICS-031]
 ---
 
 # ADR-INFOSCHEMATICS-037: A palette belongs to a colour scheme, not an outlet

@@ -1,18 +1,18 @@
 ---
-id: INFOSCHEMATICS-TOOL-041
-area: TOOL
+ki-id: INFOSCHEMATICS-TOOL-041
+ki-area: TOOL
 title: Initial package publication
-kind: deliver
-horizon: hold
-hold:
+ki-kind: deliver
+ki-horizon: hold
+ki-hold:
   reason: waiting-for
   condition: npm scope ownership and trusted publishing are confirmed for every public package, the dependency-closed version set is named, the release commit is clean and verified, and the owner explicitly authorises the publication run
-status: draft
-blocks: []
-blocked_by: []
-baseline_ref: null
-created_at: 2026-09-13T15:39:09Z
-updated_at: 2026-10-06T21:01:39Z
+ki-status: draft
+ki-blocks: []
+ki-blocked-by: []
+ki-baseline-ref: null
+ki-created-at: 2026-09-13T15:39:09Z
+ki-updated-at: 2026-10-06T21:01:39Z
 ---
 
 # Initial package publication

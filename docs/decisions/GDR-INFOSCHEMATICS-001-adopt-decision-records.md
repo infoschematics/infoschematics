@@ -1,10 +1,10 @@
 ---
-id: GDR-INFOSCHEMATICS-001
+ki-id: GDR-INFOSCHEMATICS-001
 title: Adopt Decision Records
 date: 2026-09-23
-status: current
-decision_type: governance
-decision_type_url: https://knowledgeislands.info/specifications/decision-records/gdr
+ki-status: current
+ki-decision-type: governance
+ki-decision-type-url: https://knowledgeislands.info/specifications/decision-records/gdr
 ---
 
 # GDR-INFOSCHEMATICS-001: Adopt Decision Records

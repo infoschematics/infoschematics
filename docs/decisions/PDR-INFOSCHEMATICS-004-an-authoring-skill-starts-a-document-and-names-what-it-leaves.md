@@ -1,11 +1,11 @@
 ---
-id: PDR-INFOSCHEMATICS-004
+ki-id: PDR-INFOSCHEMATICS-004
 title: An authoring skill starts a document and names what it leaves
 date: 2026-10-04
-status: current
-decision_type: product
-decision_type_url: https://knowledgeislands.info/specifications/decision-records/pdr
-decision_depends_on: [PDR-INFOSCHEMATICS-001, ADR-INFOSCHEMATICS-017, ADR-INFOSCHEMATICS-036]
+ki-status: current
+ki-decision-type: product
+ki-decision-type-url: https://knowledgeislands.info/specifications/decision-records/pdr
+ki-decision-depends-on: [PDR-INFOSCHEMATICS-001, ADR-INFOSCHEMATICS-017, ADR-INFOSCHEMATICS-036]
 ---
 
 # PDR-INFOSCHEMATICS-004: An authoring skill starts a document and names what it leaves

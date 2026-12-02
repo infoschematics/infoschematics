@@ -1,11 +1,11 @@
 ---
-id: ADR-INFOSCHEMATICS-031
+ki-id: ADR-INFOSCHEMATICS-031
 title: The product offers renderer artwork as data
 date: 2026-09-17
-status: current
-decision_type: architecture
-decision_type_url: https://knowledgeislands.info/specifications/decision-records/adr
-decision_depends_on: [ADR-INFOSCHEMATICS-009]
+ki-status: current
+ki-decision-type: architecture
+ki-decision-type-url: https://knowledgeislands.info/specifications/decision-records/adr
+ki-decision-depends-on: [ADR-INFOSCHEMATICS-009]
 ---
 
 # ADR-INFOSCHEMATICS-031: The product offers renderer artwork as data

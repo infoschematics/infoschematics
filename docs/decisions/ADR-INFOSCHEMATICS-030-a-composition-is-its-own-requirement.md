@@ -1,11 +1,11 @@
 ---
-id: ADR-INFOSCHEMATICS-030
+ki-id: ADR-INFOSCHEMATICS-030
 title: A composition is its own requirement
 date: 2026-09-17
-status: current
-decision_type: architecture
-decision_type_url: https://knowledgeislands.info/specifications/decision-records/adr
-decision_depends_on: [ADR-INFOSCHEMATICS-029]
+ki-status: current
+ki-decision-type: architecture
+ki-decision-type-url: https://knowledgeislands.info/specifications/decision-records/adr
+ki-decision-depends-on: [ADR-INFOSCHEMATICS-029]
 ---
 
 # ADR-INFOSCHEMATICS-030: A composition is its own requirement

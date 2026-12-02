@@ -1,11 +1,11 @@
 ---
-id: ADR-INFOSCHEMATICS-027
+ki-id: ADR-INFOSCHEMATICS-027
 title: Author what an emphasis means, not how it is played
 date: 2026-09-16
-status: current
-decision_type: architecture
-decision_type_url: https://knowledgeislands.info/specifications/decision-records/adr
-decision_depends_on: [ADR-INFOSCHEMATICS-012, ADR-INFOSCHEMATICS-024]
+ki-status: current
+ki-decision-type: architecture
+ki-decision-type-url: https://knowledgeislands.info/specifications/decision-records/adr
+ki-decision-depends-on: [ADR-INFOSCHEMATICS-012, ADR-INFOSCHEMATICS-024]
 ---
 
 # ADR-INFOSCHEMATICS-027: Author what an emphasis means, not how it is played
