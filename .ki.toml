@@ -65,6 +65,9 @@ script_exclusions = [
 # Each hold is a deliberate deferral of a major release pending its own verified migration.
 dependency_holds = [
   "@types/node — major releases (24, 26); the definitions track the oldest Node the packages promise in engines, per GDR-INFOSCHEMATICS-004, so this lifts when that floor does",
+  "@biomejs/biome — 2.6 adds recommended noComponentHookFactories errors in the view-canvas tests; lifts once those test components move to module scope",
+  "knip — 6.46 rewords the ignore-entry configuration hint, so scripts/unused.ts no longer matches its two sanctioned hints; lifts once that script matches the new wording",
+  "rumdl — 0.3.5 adds MD076 findings in docs/guides/developer/authoring-example-packages.md; lifts with that guide's list spacing fix",
 ]
 
 # -----------------------------------------------------------------------------
