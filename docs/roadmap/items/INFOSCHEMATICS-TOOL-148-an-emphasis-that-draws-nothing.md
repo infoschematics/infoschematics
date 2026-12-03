@@ -2,12 +2,13 @@
 ki-id: INFOSCHEMATICS-TOOL-148
 ki-area: TOOL
 title: An emphasis drawing nothing
+ki-project: infoschematics
 ki-status: triage
 ki-blocks: []
 ki-blocked-by: []
 ki-baseline-ref: null
 ki-created-at: 2026-10-04T12:34:00Z
-ki-updated-at: 2026-10-04T12:34:00Z
+ki-updated-at: 2026-12-03T18:30:00Z
 ---
 
 # An emphasis drawing nothing

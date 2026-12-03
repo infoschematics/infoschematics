@@ -4,12 +4,13 @@ ki-area: TOOL
 title: Where a claim lives
 ki-kind: deliver
 ki-horizon: now
+ki-project: infoschematics
 ki-status: in-progress
 ki-blocks: []
 ki-blocked-by: []
 ki-baseline-ref: a7b186329c71e6f8936ecf9ee652e04c13a16da6
 ki-created-at: 2026-09-23T17:10:00Z
-ki-updated-at: 2026-10-04T14:00:00Z
+ki-updated-at: 2026-12-03T18:30:00Z
 ---
 
 # Where a claim lives

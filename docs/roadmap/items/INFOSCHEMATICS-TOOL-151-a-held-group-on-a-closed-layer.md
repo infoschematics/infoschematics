@@ -2,12 +2,13 @@
 ki-id: INFOSCHEMATICS-TOOL-151
 ki-area: TOOL
 title: Held group, closed layer
+ki-project: infoschematics
 ki-status: triage
 ki-blocks: []
 ki-blocked-by: []
 ki-baseline-ref: null
 ki-created-at: 2026-11-01T23:02:00Z
-ki-updated-at: 2026-11-01T23:02:00Z
+ki-updated-at: 2026-12-03T18:30:00Z
 ---
 
 # A held group on a closed layer

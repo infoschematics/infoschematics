@@ -2,12 +2,13 @@
 ki-id: INFOSCHEMATICS-TOOL-150
 ki-area: TOOL
 title: Seconds read as milliseconds
+ki-project: infoschematics
 ki-status: triage
 ki-blocks: []
 ki-blocked-by: []
 ki-baseline-ref: null
 ki-created-at: 2026-10-04T21:08:00Z
-ki-updated-at: 2026-10-04T21:08:00Z
+ki-updated-at: 2026-12-03T18:30:00Z
 ---
 
 # Seconds read as milliseconds

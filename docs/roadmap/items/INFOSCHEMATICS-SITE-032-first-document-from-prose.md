@@ -2,12 +2,13 @@
 ki-id: INFOSCHEMATICS-SITE-032
 ki-area: SITE
 title: First document from prose
+ki-project: infoschematics
 ki-status: triage
 ki-blocks: []
 ki-blocked-by: []
 ki-baseline-ref: null
 ki-created-at: 2026-10-04T12:07:49Z
-ki-updated-at: 2026-10-04T12:07:49Z
+ki-updated-at: 2026-12-03T18:30:00Z
 ---
 
 # First document from prose
