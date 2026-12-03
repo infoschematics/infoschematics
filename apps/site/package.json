@@ -11,7 +11,7 @@
     "@infoschematics/view-canvas": "0.1.0",
     "@infoschematics/view-present": "0.1.0",
     "@infoschematics/view-studio": "0.1.0",
-    "marked": "^18.1.1",
+    "marked": "^18.2.1",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "yaml": "^2.9.1"
@@ -24,7 +24,7 @@
     "typescript": "^7.0.2",
     "vite": "^8.3.8",
     "vitest": "^5.1.1",
-    "wrangler": "^4.151.1"
+    "wrangler": "^4.165.0"
   },
   "private": true,
   "scripts": {

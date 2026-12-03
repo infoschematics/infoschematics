@@ -310,7 +310,7 @@ describe('the repository command surface', () => {
 
 /**
  * `ki:deps:update` is a mandated Knowledge Islands capability command with a mandated shape — the blanket
- * `bun update --latest` — so it cannot be taught about a hold. The hold is therefore enforced against the tree the
+ * `bun update --latest --recursive` — so it cannot be taught about a hold. The hold is therefore enforced against the tree the
  * command would leave behind: a blanket update that carries `@types/node` past the Node line the published packages
  * promise fails here rather than passing silently, because nothing else in the repository reads that range.
  */
@@ -318,7 +318,7 @@ describe('the dependency hold the blanket update would cross', () => {
   const floor = Number(releaseNodeEngine.replace(/[^\d.]/g, '').split('.')[0])
 
   it('keeps the blanket update command in its mandated shape', () => {
-    expect(rootScripts['ki:deps:update']).toBe('bun update --latest')
+    expect(rootScripts['ki:deps:update']).toBe('bun update --latest --recursive')
   })
 
   it('still declares the hold it is enforcing', async () => {
