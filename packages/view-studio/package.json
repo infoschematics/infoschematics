@@ -9,7 +9,7 @@
     "@infoschematics/view-model": "0.1.0",
     "@infoschematics/view-present": "0.1.0",
     "@scalar/api-reference-react": "^0.9.93",
-    "lucide-react": "^1.75.0"
+    "lucide-react": "^1.76.0"
   },
   "engines": {
     "node": ">=22"
