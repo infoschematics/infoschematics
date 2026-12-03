@@ -130,18 +130,18 @@ describe('the boundary tooling install root', () => {
   it('names the same dependency-cruiser as the repository', async () => {
     const [repository, tooling] = await Promise.all([
       manifestOf('package.json'),
-      manifestOf('tooling/boundaries/package.json')
+      manifestOf('tooling/depcruise/package.json')
     ])
     expect(tooling.dependencies?.['dependency-cruiser']).toBe(repository.devDependencies?.['dependency-cruiser'])
   })
 
   it('pins a TypeScript the checker can actually drive', async () => {
-    const tooling = await manifestOf('tooling/boundaries/package.json')
+    const tooling = await manifestOf('tooling/depcruise/package.json')
     expect(major(tooling.dependencies?.typescript ?? '')).toBeLessThan(refusedMajor())
   })
 
   it('still declares the hold it is enforcing', async () => {
-    // When this fails, dependency-cruiser drives the repository's own TypeScript and `tooling/boundaries` can go.
+    // When this fails, dependency-cruiser drives the repository's own TypeScript and `tooling/depcruise` can go.
     const repository = await manifestOf('package.json')
     expect(major(repository.devDependencies?.typescript ?? '')).toBeGreaterThanOrEqual(refusedMajor())
   })

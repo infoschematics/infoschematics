@@ -42,8 +42,8 @@
       "inputs": [
         "$TURBO_DEFAULT$",
         "$TURBO_ROOT$/.dependency-cruiser.ts",
-        "$TURBO_ROOT$/tooling/boundaries/package.json",
-        "$TURBO_ROOT$/tooling/boundaries/bun.lock",
+        "$TURBO_ROOT$/tooling/depcruise/package.json",
+        "$TURBO_ROOT$/tooling/depcruise/bun.lock",
         "$TURBO_ROOT$/packages/*/package.json",
         "$TURBO_ROOT$/packages/*/src/**",
         "$TURBO_ROOT$/apps/*/package.json",
@@ -125,8 +125,8 @@
         "scripts/**",
         "tsconfig.json",
         "package.json",
-        "tooling/boundaries/package.json",
-        "tooling/boundaries/bun.lock"
+        "tooling/depcruise/package.json",
+        "tooling/depcruise/bun.lock"
       ]
     },
     "//#self:unused:verify": {

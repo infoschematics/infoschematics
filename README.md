@@ -111,7 +111,7 @@ The `self:` commands, by subject:
 | Subject | Commands | What it covers |
 | --- | --- | --- |
 | the whole gate | `self:check`, `self:dev` | `self:check` is the gate to run before committing; `self:dev` builds the packages then starts the site. |
-| boundaries | `self:boundaries:verify` | dependency-cruiser over every workspace source root and `scripts/`, through the TypeScript 6 install root at `tooling/boundaries`, refusing a cruise that measured too little to be evidence. |
+| boundaries | `self:boundaries:verify` | dependency-cruiser over every workspace source root and `scripts/`, through the TypeScript 6 install root at `tooling/depcruise`, refusing a cruise that measured too little to be evidence. |
 | a browser look | `self:browser:look` | A real browser over the site the command serves itself, writing captures and a log under `reports/`, and refusing to call a look evidence when it captured nothing, when the page or its console reported an error, or when a capture is too small to be a rendered page. |
 | the deployment seam | `self:cf:build` | Cloudflare Pages' configured build command, which delegates to `build` rather than restating it. |
 | examples | `self:examples:generate`, `self:examples:render`, `self:examples:verify` | The generated example registry, and rendering one authored document to a standalone SVG under `reports/`. |

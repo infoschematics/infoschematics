@@ -9,14 +9,14 @@ import { afterAll, beforeAll, describe, expect, it } from 'vitest'
 /*
  * The dependency-boundary proof, run through Site's own `vitest run` because the KI engineering audit needs one bare
  * Vitest entrypoint to drive it, and Site is the workspace that already depends on every other one. It reads Site's
- * code no more than any other: it cruises every workspace through the isolated checker at `tooling/boundaries`, and
+ * code no more than any other: it cruises every workspace through the isolated checker at `tooling/depcruise`, and
  * holds both halves of a boundary check that can fail open — the real graph is read and clean, and every stated rule
  * still reports a deliberate crossing by name. `scripts/dependency-boundaries.test.ts` and `scripts/boundaries.ts`
  * remain the repository's own gate; this is the same ruleset proved through the binary the gate drives.
  */
 const execute = promisify(execFile)
 const root = resolve(import.meta.dirname, '../../..')
-const tooling = join(root, 'tooling/boundaries')
+const tooling = join(root, 'tooling/depcruise')
 const checker = join(tooling, 'node_modules/.bin/depcruise')
 
 /** Near today's 346-module cruise, so a parser that reads a plausible fraction of the repository cannot clear it. */

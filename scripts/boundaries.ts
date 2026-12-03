@@ -93,7 +93,7 @@ export const assess = (cruise: Cruise): readonly string[] => {
  * checker gets its own install root, outside the workspace graph, holding the TypeScript 6 it can drive. Nothing
  * else in the repository resolves it, and the repository's own TypeScript is untouched.
  */
-const tooling = 'tooling/boundaries'
+const tooling = 'tooling/depcruise'
 
 /** Run the boundary tooling's own dependency-cruiser over the source roots and return its graph. */
 const cruise = async (): Promise<Cruise> => {

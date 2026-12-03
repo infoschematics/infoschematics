@@ -68,7 +68,7 @@
     "ki:site:deploy": "bun run --cwd apps/site deploy",
     "ki:site:dev": "bun run --cwd apps/site ki:site:dev",
     "ki:site:preview": "bun run --cwd apps/site preview",
-    "prepare": "git config core.hooksPath .githooks && bun install --frozen-lockfile --cwd tooling/boundaries",
+    "prepare": "git config core.hooksPath .githooks && bun install --frozen-lockfile --cwd tooling/depcruise",
     "self:boundaries:verify": "bun scripts/boundaries.ts",
     "self:browser:look": "bun scripts/look.ts",
     "self:cf:build": "bun run self:packages:build && bun install --frozen-lockfile && bun run build",

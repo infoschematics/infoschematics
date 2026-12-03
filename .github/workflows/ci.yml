@@ -26,7 +26,7 @@ jobs:
       # The dependency-boundary checker has its own install root outside the workspace graph, so the root install
       # does not reach it; the audit and Site's boundary suite both drive its binary.
       - name: Install boundary checker
-        run: bun install --frozen-lockfile --cwd tooling/boundaries
+        run: bun install --frozen-lockfile --cwd tooling/depcruise
 
       # Turborepo replays any task whose declared inputs are unchanged, so a run that touches
       # one package pays for that package rather than for the whole gate.
