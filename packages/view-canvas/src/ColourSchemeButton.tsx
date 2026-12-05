@@ -9,8 +9,8 @@
  * here rather than taken from an icon set, because Studio has an icon dependency and the website deliberately does
  * not: a shared control that needed `lucide-react` would be a control the site could not use without acquiring one.
  *
- * The name still says button; the internal naming sweep is the "One word for mode" idea, now in Harbour's ideas area:
- * https://github.com/krisb/ki-cairn-harbour/blob/main/knowledge/maturation/ideas/humans-not-robots/infoschematics/one-word-for-mode.md
+ * The name still says button; the internal naming sweep is the "One word for mode" idea, now in Harbour's ideas area
+ * (Harbour is a private repository, so there is no public link).
  */
 import { type ColourSchemeChoice, useColourScheme } from './colour-scheme.ts'
 
