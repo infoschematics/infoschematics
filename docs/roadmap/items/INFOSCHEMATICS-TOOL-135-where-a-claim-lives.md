@@ -3,14 +3,18 @@ ki-id: INFOSCHEMATICS-TOOL-135
 ki-area: TOOL
 title: Where a claim lives
 ki-kind: deliver
-ki-horizon: now
+ki-horizon: hold
+ki-hold:
+  reason: waiting-for
+  condition: "Kris picks the record up."
+  review: 2027-01-07
 ki-project: infoschematics
 ki-status: in-progress
 ki-blocks: []
 ki-blocked-by: []
 ki-baseline-ref: a7b186329c71e6f8936ecf9ee652e04c13a16da6
 ki-created-at: 2026-09-23T17:10:00Z
-ki-updated-at: 2026-12-03T18:30:00Z
+ki-updated-at: 2026-12-07T01:45:00Z
 ---
 
 # Where a claim lives
@@ -170,3 +174,7 @@ The `docs/decisions/references/` pattern was raised on the same day and is the m
 ### Adoption
 
 Adopted into Now on 2026-09-23 at the request that this be handled as a Now-horizon item rather than folded into the Decision Record consolidation.
+
+### Put on hold
+
+7 December 2026: put on hold on Kris's answer HOLD-IN-PROGRESS a, in Moss's regroup of the territory for maintenance. Status and baseline kept. Release: Kris picks the record up.
