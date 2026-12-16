@@ -8,6 +8,7 @@
 [repo]
 backpacks = [
   "knowledgeislands/ki-agent-backpack",
+  "humansnotrobots/hnr-agent-backpack",
 ]
 
 [skills.ki-repo]
