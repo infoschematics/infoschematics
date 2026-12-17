@@ -22,7 +22,10 @@ const sanctioned: Readonly<Record<string, string>> = {
 }
 
 /** How Knip's default reporter renders a sanctioned ignore entry: the path, the file it came from, and the advice. */
-const hintRow = (path: string) => new RegExp(`^${path.replace(/[.]/g, '\\.')}\\s+knip\\.json\\s+Remove from ignore$`)
+const hintRow = (path: string) =>
+  new RegExp(
+    `^${path.replace(/[.]/g, '\\.')}\\s+(?:knip\\.json\\s+Remove from ignore|Remove from knip\\.json → ignore \\(no matches\\))$`
+  )
 
 const hints = 'Configuration hints'
 
