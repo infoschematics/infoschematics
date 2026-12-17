@@ -3,6 +3,8 @@ ki-id: INFOSCHEMATICS-TOOL-150
 ki-area: TOOL
 title: Seconds read as milliseconds
 ki-project: infoschematics
+ki-size: m
+ki-assignee: work/hnr.apex
 ki-status: triage
 ki-blocks: []
 ki-blocked-by: []

@@ -9,6 +9,8 @@ ki-hold:
   condition: "Kris picks the record up."
   review: 2027-01-07
 ki-project: infoschematics
+ki-size: l
+ki-assignee: work/hnr.apex
 ki-status: in-progress
 ki-blocks: []
 ki-blocked-by: []

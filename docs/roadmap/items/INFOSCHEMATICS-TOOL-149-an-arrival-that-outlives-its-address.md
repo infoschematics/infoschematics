@@ -3,6 +3,8 @@ ki-id: INFOSCHEMATICS-TOOL-149
 ki-area: TOOL
 title: Arrival outlives its address
 ki-project: infoschematics
+ki-size: m
+ki-assignee: work/hnr.apex
 ki-status: triage
 ki-blocks: []
 ki-blocked-by: []

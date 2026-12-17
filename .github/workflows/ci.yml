@@ -41,9 +41,15 @@ jobs:
       - name: Install browser-test runtime
         run: bunx playwright install --with-deps chromium
 
+      - name: Read released KI pin
+        run: |
+          set -euo pipefail
+          KI_VERSION=$(tr -d '[:space:]' < .github/ki-version)
+          [[ "$KI_VERSION" =~ ^v[0-9]+\.[0-9]+\.[0-9]+$ ]]
+          printf 'KI_VERSION=%s\n' "$KI_VERSION" >> "$GITHUB_ENV"
+
       - name: Install and verify released KI
         env:
-          KI_VERSION: v0.27.2
           KI_ROOT: ${{ runner.temp }}/ki-fnd-001
         run: |
           set -euo pipefail

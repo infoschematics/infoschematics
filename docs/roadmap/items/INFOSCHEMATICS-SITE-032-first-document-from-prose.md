@@ -3,6 +3,8 @@ ki-id: INFOSCHEMATICS-SITE-032
 ki-area: SITE
 title: First document from prose
 ki-project: infoschematics
+ki-size: m
+ki-assignee: work/hnr.apex
 ki-status: triage
 ki-blocks: []
 ki-blocked-by: []

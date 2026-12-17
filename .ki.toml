@@ -16,6 +16,8 @@ repo_type = "project"
 primary_shape = "ki-repo-website"
 repository = "https://github.com/infoschematics/infoschematics"
 title = "Infoschematics"
+# Under active development towards its first package publication and a public site.
+maturity = "growing"
 capital = "https://github.com/krisb/hnr-principal"
 description = "The Infoschematic domain model, framework-neutral view model, interactive views, authored examples, guidance, and public website."
 repo_code = "INFOSCHEMATICS"

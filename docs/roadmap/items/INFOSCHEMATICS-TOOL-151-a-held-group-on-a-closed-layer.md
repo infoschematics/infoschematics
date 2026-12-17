@@ -3,6 +3,8 @@ ki-id: INFOSCHEMATICS-TOOL-151
 ki-area: TOOL
 title: Held group, closed layer
 ki-project: infoschematics
+ki-size: s
+ki-assignee: work/hnr.apex
 ki-status: triage
 ki-blocks: []
 ki-blocked-by: []

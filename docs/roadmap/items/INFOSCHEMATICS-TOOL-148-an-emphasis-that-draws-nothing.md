@@ -3,6 +3,8 @@ ki-id: INFOSCHEMATICS-TOOL-148
 ki-area: TOOL
 title: An emphasis drawing nothing
 ki-project: infoschematics
+ki-size: s
+ki-assignee: work/hnr.apex
 ki-status: triage
 ki-blocks: []
 ki-blocked-by: []

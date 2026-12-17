@@ -8,6 +8,8 @@ ki-hold:
   reason: waiting-for
   condition: npm scope ownership and trusted publishing are confirmed for every public package, the dependency-closed version set is named, the release commit is clean and verified, and the owner explicitly authorises the publication run
 ki-project: infoschematics
+ki-size: m
+ki-assignee: work/hnr.apex
 ki-status: draft
 ki-blocks: []
 ki-blocked-by: []
@@ -34,7 +36,13 @@ This item does not change package APIs, select new versions without reviewing th
 
 Move this item to Next only when npm scope ownership and trusted-publishing configuration are confirmed for every public package, the intended dependency-closed version set is named, the release commit is clean and verified, and the user explicitly authorises that publication run.
 
-## Current state
+## Release shape
+
+When unblocked, shape one execution plan from the release guide that runs local verification, inspects each packed tarball, publishes in dependency order, verifies registry installation from a clean consumer, records exact versions and provenance, and stops on the first failure. A partial publication is repaired forward; published versions are never overwritten.
+
+## Discussion
+
+### Where it stood on 2026-12-03
 
 The waiting condition is **not met**. The repository-side preparation is in good shape and the defect that would have made a first run publish an incomplete set has been fixed; the registry-side confirmations still do not exist.
 
@@ -46,7 +54,7 @@ What is in place:
 - `bun run self:packages:pack-smoke` passes for all eight, which is the clean-consumer install, import, server-render, and CLI-invocation evidence the guide calls the required dry run (`docs/guides/developer/releasing-packages.md:29`).
 - `docs/guides/developer/releasing-packages.md` describes the whole workflow, and `.github/workflows/release-npm.yml` implements a `workflow_dispatch`-only, tag-checked, environment-gated, OIDC-provenance publication that refuses to overwrite an existing version (`:112-116`).
 
-## Outstanding
+### Outstanding
 
 1. **The workflow's package list is fixed.** It published seven of the eight packages, because `.github/workflows/release-npm.yml` carried the set twice as hand-written shell arrays and both copies omitted `packages/cli`. `INFOSCHEMATICS-TOOL-070` corrected it in `f4720a00`: the CLI is in both the version check and the publish loop, and `scripts/release/workflow.test.ts` now asserts the workflow's lists agree with `releasePackages`, so the arrays cannot drift back. That record was delivered, accepted, and pruned, which is why it no longer appears in this item's `blocked_by`.
 2. **No registry- or GitHub-side confirmation is recorded anywhere.** The guide requires the organisation to control the `@infoschematics` scope and all eight names, a trusted publisher bound per package to this repository with workflow `release-npm.yml`, environment `npm`, and allowed action `npm publish`, a GitHub environment named `npm` with reviewer protection, and a ruleset protecting `v*` tags (`docs/guides/developer/releasing-packages.md:7-9`). None of that is observable from the tree, and none of it has been evidenced. Until each is confirmed, the first leg of the waiting condition is simply unanswered.
@@ -56,15 +64,9 @@ What is in place:
 
 Items 3 and 4 are repository work that can proceed without any registry credential. Items 2 and 5 are the owner's to answer and cannot be discharged from inside the tree.
 
-## Release shape
-
-When unblocked, shape one execution plan from the release guide that runs local verification, inspects each packed tarball, publishes in dependency order, verifies registry installation from a clean consumer, records exact versions and provenance, and stops on the first failure. A partial publication is repaired forward; published versions are never overwritten.
-
-## Dependencies / blocks
+### Dependencies and blocks
 
 Blocked by the unrecorded registry configuration and the absent authorisation, both described under Outstanding. Neither is a roadmap dependency, because neither can be discharged from inside this repository. The workflow gap that once blocked it became `INFOSCHEMATICS-TOOL-070` and was delivered on its own verification, which is exactly what keeping it separate was for: fixing it was ordinary repository work rather than progress towards publishing.
-
-## Discussion
 
 ### Authority
 
