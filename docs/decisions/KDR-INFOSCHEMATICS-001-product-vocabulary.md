@@ -18,7 +18,7 @@ The domain, views, renderers, authored configurations, documentation, and interf
 
 Infoschematics uses one layered vocabulary. Product terms describe authored data and presentation material. Production terms describe how a Producer creates and presents that product to an Audience. Code names follow the package responsibility that owns them.
 
-The canonical current terms live in [the vocabulary reference](../reference/vocabulary.md). This record owns why one vocabulary exists; the reference owns the words themselves.
+The canonical current terms live in the vocabulary reference (`docs/reference/vocabulary.md`). This record owns why one vocabulary exists; the reference owns the words themselves.
 
 Retired public concepts are not reintroduced as synonyms. Ordinary domain prose may still use the same English words where they do not name Infoschematics concepts.
 

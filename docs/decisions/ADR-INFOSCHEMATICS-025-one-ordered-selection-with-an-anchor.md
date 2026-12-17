@@ -22,7 +22,7 @@ A group operation also needs somewhere to measure from. Aligning to the bounding
 
 ## Decision
 
-Design has one selection: an ordered set. Its first element is the **anchor** ([`selection-anchor`](../reference/vocabulary.md#selection-anchor)), and the anchor is published as the single selection as well, so a single-element selection is not a special case but the one-element instance of the general one. Holding a group is an ordering operation on that selection; nothing else keeps a parallel record of what is held.
+Design has one selection: an ordered set. Its first element is the **anchor** (`selection-anchor` (`docs/reference/vocabulary.md#selection-anchor`)), and the anchor is published as the single selection as well, so a single-element selection is not a special case but the one-element instance of the general one. Holding a group is an ordering operation on that selection; nothing else keeps a parallel record of what is held.
 
 Every align edge and both distribute axes are measured from the anchor. The anchor never moves, so a control is idempotent: pressing it again asks for an arrangement that already holds. The anchor keeps the existing selected treatment and the other held elements are drawn in the same colour but broken, because a Producer has to see which element the others will be brought onto before pressing anything.
 
@@ -38,4 +38,4 @@ Measuring from the anchor makes the result depend on the Producer's first pick, 
 
 The cost is in review granularity. One group operation is one undo step, but it lists one row per changed element, because a row names the authored source a review has to read and a collapsed row would hide changed lines. A reviewer therefore sees six rows for a six-element align, and reverses them with one undo.
 
-[The Studio view design](references/design-view-studio.md) states the production workflow this one selection is a part of, so a reader can see what the anchor is ultimately for.
+The Studio view design (`docs/reference/design-view-studio.md`) states the production workflow this one selection is a part of, so a reader can see what the anchor is ultimately for.

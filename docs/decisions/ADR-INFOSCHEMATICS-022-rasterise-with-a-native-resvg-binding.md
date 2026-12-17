@@ -12,7 +12,7 @@ ki-decision-depends-on: [ADR-INFOSCHEMATICS-017, ADR-INFOSCHEMATICS-010]
 
 ## Context
 
-`ADR-INFOSCHEMATICS-017` made the renderer command a thin Node adapter, and `CLI-005` in [the command-line rendering specification](../specs/command-line-rendering.md) held it to two workspace dependencies and no third-party runtime at all. PNG output is the first capability that cannot be built from the canonical libraries: something has to resolve an SVG document into pixels.
+`ADR-INFOSCHEMATICS-017` made the renderer command a thin Node adapter, and `CLI-005` in the command-line rendering specification (`docs/specs/command-line-rendering.md`) held it to two workspace dependencies and no third-party runtime at all. PNG output is the first capability that cannot be built from the canonical libraries: something has to resolve an SVG document into pixels.
 
 Three engines were realistic. A headless browser is the most faithful, and the repository already runs Playwright for browser tests, but it is a several-hundred-megabyte install imposed on every consumer of a command whose main job is writing SVG to a pipe. `@resvg/resvg-wasm` needs no native build at all, but WebAssembly cannot reach the host font stack: text renders only from fonts the caller supplies as buffers, so the default invocation would silently drop every label. `@resvg/resvg-js` is the same renderer as a native binding, shipping prebuilt binaries for twelve platforms at roughly 3.4 MB installed, and it can read system fonts.
 

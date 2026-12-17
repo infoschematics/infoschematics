@@ -12,9 +12,9 @@ ki-decision-depends-on: [ADR-INFOSCHEMATICS-024]
 
 ## Context
 
-`ADR-INFOSCHEMATICS-024` put [Diagram Dynamics](../reference/vocabulary.md#diagram-dynamic) in the document and left every occurrence of one to a host: `DYNAMIC-002` recognises a `DynamicOccurrence` carrying a `dynamicId` and a host-owned `occurrenceKey`, and nothing else can originate one. A [Scene](../reference/vocabulary.md#scene) could already signal the Flows it focuses — `SIGNAL-003` — but that is focus read as movement, not the document naming what it wants shown.
+`ADR-INFOSCHEMATICS-024` put Diagram Dynamics (`docs/reference/vocabulary.md#diagram-dynamic`) in the document and left every occurrence of one to a host: `DYNAMIC-002` recognises a `DynamicOccurrence` carrying a `dynamicId` and a host-owned `occurrenceKey`, and nothing else can originate one. A Scene (`docs/reference/vocabulary.md#scene`) could already signal the Flows it focuses — `SIGNAL-003` — but that is focus read as movement, not the document naming what it wants shown.
 
-So an authored [Sequence](../reference/vocabulary.md#sequence) could not say "play this Dynamic here". A Producer who declared `record-delivered` and wanted it to play as a Scene arrives had to wire the host to the Sequence's position, which puts the choreography of a presentation outside the document that is the presentation.
+So an authored Sequence (`docs/reference/vocabulary.md#sequence`) could not say "play this Dynamic here". A Producer who declared `record-delivered` and wanted it to play as a Scene arrives had to wire the host to the Sequence's position, which puts the choreography of a presentation outside the document that is the presentation.
 
 `INFOSCHEMATICS-TOOL-023` asked for four playback statements — once, repeatedly, continuously, and in an ordered cascade — and the three delivered contracts disagreed about whether a document may carry any of them. `DYNAMIC-001` keeps the Dynamic vocabulary finite and refuses a second way of saying how something is drawn; `DYNAMIC-002` gives a sustained statement its shape already, as an occurrence of a Dynamic whose `depicts` is `state`; `SIGNAL-003` requires Scene signal derivation to stay pure, framework-neutral and independent of timers.
 

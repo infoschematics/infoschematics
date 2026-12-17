@@ -12,7 +12,7 @@ ki-decision-depends-on: [ADR-INFOSCHEMATICS-003, ADR-INFOSCHEMATICS-006, ADR-INF
 
 ## Context
 
-A [Region](../reference/vocabulary.md#region) has geometry from two sources, and both offered a way to compute it instead of writing it down.
+A Region (`docs/reference/vocabulary.md#region`) has geometry from two sources, and both offered a way to compute it instead of writing it down.
 
 The first is its extent. Matrix-like diagrams repeat coordinates: the IBC diagram has ten Regions, six sharing its upper-row `y` and `height`, four sharing its lower-row values, and two spanning the same width; the self-describing Infoschematic has eleven Regions with three repeated panel-row extents and four repeated outer-row widths. An authored Region reference could remove that repetition, but it would make one Region's geometry depend on another, introducing partial-axis syntax, stale references, cycles, update propagation, and renderer ordering into a model where Regions otherwise state independent geography.
 

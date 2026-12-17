@@ -2,7 +2,7 @@
 
 [Infoschematics](/docs/reference/vocabulary/#infoschematic) separates authored product data, framework-neutral behaviour, derived visual calculations, output-specific rendering, authored examples, and host publication.
 
-The reasons for this direction are recorded in [the framework-neutral library decision](../PDR-INFOSCHEMATICS-001-an-infoschematic-is-an-authored-definition-not-a-drawing.md), [the ownership decision](../ADR-INFOSCHEMATICS-004-source-sorted-by-ownership.md), [the host-boundary decision](../ADR-INFOSCHEMATICS-005-host-owned-configuration.md), and [the monorepo-root decision](../ADR-INFOSCHEMATICS-008-ownership-based-monorepo-roots.md).
+The reasons for this direction are recorded in [the framework-neutral library decision](../decisions/PDR-INFOSCHEMATICS-001-an-infoschematic-is-an-authored-definition-not-a-drawing.md), [the ownership decision](../decisions/ADR-INFOSCHEMATICS-004-source-sorted-by-ownership.md), [the host-boundary decision](../decisions/ADR-INFOSCHEMATICS-005-host-owned-configuration.md), and [the monorepo-root decision](../decisions/ADR-INFOSCHEMATICS-008-ownership-based-monorepo-roots.md).
 
 ## Current package graph
 
@@ -101,7 +101,7 @@ Authored Infoschematic examples use the `is-` prefix. Reusable packages and host
 
 Every example package is a copyable starting point rather than a fixture the repository happens to share. Each one authors its Infoschematic as canonical YAML beside its manifest, declares what it contains under an `infoschematics.examples` key, ships a generated typed export for browser consumers, and carries a README, a `check` command, and a `render` command that work unchanged after the directory is copied out of this repository.
 
-The YAML is the single authored source. The typed export is generated from it by `bun run self:examples:generate`, embeds the exact document it was generated from, and parses that document at import time, so a consumer's model and a reader's document cannot disagree. `bun run self:examples:verify` fails the repository check when a committed export no longer matches its YAML. Two hand-maintained copies of one diagram would drift silently, which is the reason for generating rather than authoring the export; [ADR-INFOSCHEMATICS-020](../ADR-INFOSCHEMATICS-020-generate-example-exports-from-authored-yaml.md) records the trade.
+The YAML is the single authored source. The typed export is generated from it by `bun run self:examples:generate`, embeds the exact document it was generated from, and parses that document at import time, so a consumer's model and a reader's document cannot disagree. `bun run self:examples:verify` fails the repository check when a committed export no longer matches its YAML. Two hand-maintained copies of one diagram would drift silently, which is the reason for generating rather than authoring the export; [ADR-INFOSCHEMATICS-020](../decisions/ADR-INFOSCHEMATICS-020-generate-example-exports-from-authored-yaml.md) records the trade.
 
 Discovery follows the same metadata. `scripts/render-example.ts` builds its renderable catalogue from what the packages declare rather than from a list held in the script, so adding an example is a change to that package alone.
 
@@ -125,7 +125,7 @@ export function Page() {
 }
 ```
 
-`App` remains exported as a compatibility name for `Studio`. A host that retains authored YAML may instead pass Studio the opaque `InfoschematicDocument` Domain Core parsed, through the `document` prop. Studio then hands back only validated document changes and whole-source replacements, and the host alone accepts, persists, and reconciles source, as [ADR-INFOSCHEMATICS-019](../ADR-INFOSCHEMATICS-019-preserve-authored-source-through-validated-edits.md) records.
+`App` remains exported as a compatibility name for `Studio`. A host that retains authored YAML may instead pass Studio the opaque `InfoschematicDocument` Domain Core parsed, through the `document` prop. Studio then hands back only validated document changes and whole-source replacements, and the host alone accepts, persists, and reconciles source, as [ADR-INFOSCHEMATICS-019](../decisions/ADR-INFOSCHEMATICS-019-preserve-authored-source-through-validated-edits.md) records.
 
 View Model normalises either supported input once, then derives lookup tables, routed paths, visibility state, and editing state from the canonical value. Descendants consume the derived runtime through internal context rather than importing or re-projecting authored data. `InfoschematicConfig` remains accepted only at the public compatibility boundary; Canvas, Present, Studio presentation, and static rendering consume canonical runtime concepts internally. Compatibility-only Studio source-edit projections remain explicitly named until the document-edit protocol owns them.
 
@@ -135,7 +135,7 @@ Runtime construction is not allowed to throw for a document the contract accepte
 
 ## Additive views
 
-[ADR-INFOSCHEMATICS-006](../ADR-INFOSCHEMATICS-006-additive-views-and-renderers.md) governs the delivered interactive chain:
+[ADR-INFOSCHEMATICS-006](../decisions/ADR-INFOSCHEMATICS-006-additive-views-and-renderers.md) governs the delivered interactive chain:
 
 ```text
 @infoschematics/view-canvas
@@ -155,13 +155,13 @@ A host may display static SVG as an inert image or insert the generated string i
 
 ## Renderer boundary
 
-[ADR-INFOSCHEMATICS-009](../ADR-INFOSCHEMATICS-009-host-provided-versioned-renderers.md) governs the extension boundary. Authored Fabrics, Overlays and Callouts carry only stable renderer keys and serialisable properties. Configuration never carries JSX, component constructors, callbacks, validators, derived registries, or runtime stores.
+[ADR-INFOSCHEMATICS-009](../decisions/ADR-INFOSCHEMATICS-009-host-provided-versioned-renderers.md) governs the extension boundary. Authored Fabrics, Overlays and Callouts carry only stable renderer keys and serialisable properties. Configuration never carries JSX, component constructors, callbacks, validators, derived registries, or runtime stores.
 
 Canvas owns immutable, host-provided Fabric and Overlay renderer definitions, runtime property validation, structured diagnostics, and deterministic accessible fallbacks. Present extends the same contract for Callout definitions while retaining ownership of Callout placement, Audience content, and navigation controls. Studio passes the registry through the lower Views and retains compatibility re-exports rather than defining a second contract.
 
 React context distributes one application's supplied registry internally; it is not a mutable public registration surface. Shared SVG definitions and Scope icons remain host-level supporting renderers. They do not change the versioned property contract.
 
-The product also offers a standard catalogue of named treatments, stated as serialisable artwork data in View Model rather than as components, so every outlet draws the same piece from one description. [ADR-INFOSCHEMATICS-031](../ADR-INFOSCHEMATICS-031-the-product-offers-renderer-artwork-as-data.md) extends the registry decision rather than reversing it: resolution consults the host's registry first and reaches the catalogue only where the host answers nothing, so a host registration under a standard key wins, and a catalogue answer reports no diagnostic.
+The product also offers a standard catalogue of named treatments, stated as serialisable artwork data in View Model rather than as components, so every outlet draws the same piece from one description. [ADR-INFOSCHEMATICS-031](../decisions/ADR-INFOSCHEMATICS-031-the-product-offers-renderer-artwork-as-data.md) extends the registry decision rather than reversing it: resolution consults the host's registry first and reaches the catalogue only where the host answers nothing, so a host registration under a standard key wins, and a catalogue answer reports no diagnostic.
 
 Keys that neither the host nor the catalogue answers, unsupported definition versions, invalid properties, and duplicate keys are reported through structured host diagnostics without becoming Audience-facing exceptions. A Fabric keeps labelled bounds and interaction geometry, an Overlay receives a labelled placeholder, and a Callout keeps its standard accessible presentation. Static SVG follows the same serialisable input boundary and never imports the React registry; it draws catalogue artwork from the same data Canvas does.
 
@@ -175,6 +175,6 @@ This boundary covers values that must agree across renderers or between TypeScri
 
 ## Website role
 
-[ADR-INFOSCHEMATICS-007](../ADR-INFOSCHEMATICS-007-site-as-public-outlet.md) makes Site the public outlet for packages, canonical consumer documentation, and examples. The homepage may explain Infoschematics visually, but Site does not define product types or reusable behaviour.
+[ADR-INFOSCHEMATICS-007](../decisions/ADR-INFOSCHEMATICS-007-site-as-public-outlet.md) makes Site the public outlet for packages, canonical consumer documentation, and examples. The homepage may explain Infoschematics visually, but Site does not define product types or reusable behaviour.
 
 The examples remain separate authored definitions that can be tested and reused independently. The homepage renders the homepage overview from `is-infoschematics` through the framework-neutral SVG renderer as inline SVG, and the Playground mounts the blank, homepage and showcase definitions in Studio as source-retaining documents; neither composition moves View or host ownership into an authored package. The former standalone website repository remains outside the monorepo.

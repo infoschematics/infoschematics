@@ -20,7 +20,7 @@ Two failure modes follow from that, and both had already appeared. The first is 
 
 **Adjacent projects are read for what they make visible, never for material to take.** A survey entry records the question a project answers and the trade-off its answer exposes. Every choice Infoschematics reaches is argued in its own Decision Records against this product's own constraints, and a comparison may motivate a decision or sharpen its alternatives but never stands in for the reasoning. An entry earns its place by making a trade-off legible, including — especially — where the project resolves one the other way.
 
-**Tracked comparisons live in `docs/decisions/references/`.** That directory holds supporting material for the decision collection: surveys of adjacent projects, evidence tables, and anything else a record wants to point at. [The related-tools survey](references/related-tools.md) is its first occupant. The directory sits inside `docs/decisions/` so a record cites it as a sibling path and never reaches outside the collection to something that may move.
+**Tracked comparisons live in `docs/reference/`.** That directory holds the repository's reference material: surveys of adjacent projects, evidence tables, and anything else a record wants to point at. The related-tools survey (`docs/reference/related-tools.md`) is its first occupant. The decisions directory holds only Decision Records and their index, so a record names the survey by its path and never links outside the collection.
 
 **A record remains readable without following the link.** A supporting file may be cited by several records, by one, or by none, and a Decision Record that leans on a comparison states the point in its own body rather than delegating it. Supporting files are not Decision Records: they carry no identifier, no status, and no entry in the ordered index.
 
@@ -30,6 +30,6 @@ Two failure modes follow from that, and both had already appeared. The first is 
 
 The survey stays honest about its purpose, and a reader who meets an entry knows they are reading evidence rather than a plan. Comparisons that would otherwise accumulate inside records, guides and roadmap items have one address, so removing a project or correcting an entry is one edit.
 
-The directory gives the repository a place to put durable supporting material of any kind without expanding the Decision Record collection itself, and the index in [the decision-record README](_index.md) says the directory exists without listing its contents among the records.
+The directory gives the repository a place to put durable supporting material of any kind without expanding the Decision Record collection itself.
 
 The cost is a small discipline at authoring time: a comparison is not an argument, so a record citing one still has to say, in its own words, what follows for this product.

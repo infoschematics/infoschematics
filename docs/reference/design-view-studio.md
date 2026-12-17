@@ -51,7 +51,7 @@ Grid interval and Canvas extent belong to the Diagram, not to a selection. The i
 
 ## Selection
 
-Design holds one ordered selection. Its first element is the [selection anchor](/docs/reference/vocabulary/#selection-anchor), a single selection is the one-element case of the same thing, and every control that acts on the selection acts on the anchor; only group geometry operations, align and distribute, look past it, as [ADR-INFOSCHEMATICS-025](../ADR-INFOSCHEMATICS-025-one-ordered-selection-with-an-anchor.md) records. The anchor's kind determines which structured controls appear. A Producer may also close an [interaction layer](/docs/reference/vocabulary/#interaction-layer) per kind, so its elements stop answering the pointer and keyboard without changing what is drawn.
+Design holds one ordered selection. Its first element is the [selection anchor](/docs/reference/vocabulary/#selection-anchor), a single selection is the one-element case of the same thing, and every control that acts on the selection acts on the anchor; only group geometry operations, align and distribute, look past it, as [ADR-INFOSCHEMATICS-025](../decisions/ADR-INFOSCHEMATICS-025-one-ordered-selection-with-an-anchor.md) records. The anchor's kind determines which structured controls appear. A Producer may also close an [interaction layer](/docs/reference/vocabulary/#interaction-layer) per kind, so its elements stop answering the pointer and keyboard without changing what is drawn.
 
 - Selecting a Region exposes its extent and geographic role.
 - Selecting a Fabric or Card exposes identity, text, placement, renderer properties and ports.
@@ -92,7 +92,7 @@ Creation starts with a valid minimal artefact and then exposes its editable prop
 
 ## Library
 
-The Library offers reusable Card, Fabric, Flow and Point starting points, not linked instances. Instantiation deep-copies the serialisable seed, allocates one fresh code that is also its `id`, takes its Card Collection from the document and its Scope or selected Flow endpoints from the Producer's context, places it clear of what is already drawn, and produces the same create operation as any other Design creation, by the one route [ADR-INFOSCHEMATICS-038](../ADR-INFOSCHEMATICS-038-a-creation-reaches-the-document-by-one-route.md) records. Template metadata and provenance never enter the authored document.
+The Library offers reusable Card, Fabric, Flow and Point starting points, not linked instances. Instantiation deep-copies the serialisable seed, allocates one fresh code that is also its `id`, takes its Card Collection from the document and its Scope or selected Flow endpoints from the Producer's context, places it clear of what is already drawn, and produces the same create operation as any other Design creation, by the one route [ADR-INFOSCHEMATICS-038](../decisions/ADR-INFOSCHEMATICS-038-a-creation-reaches-the-document-by-one-route.md) records. Template metadata and provenance never enter the authored document.
 
 A Flow template is available only when the Producer has selected two valid, distinct ports and a Flow family. Its copied route begins and ends at those ports and is orthogonal before it enters the draft.
 

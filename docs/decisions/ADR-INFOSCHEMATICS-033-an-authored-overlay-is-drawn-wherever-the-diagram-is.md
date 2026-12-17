@@ -12,9 +12,9 @@ ki-decision-depends-on: [ADR-INFOSCHEMATICS-031]
 
 ## Context
 
-An [Overlay](../reference/vocabulary.md#overlay) is authorable — `diagram.overlays` is in the schema and reaches the runtime — and until this decision neither outlet drew one from an authored document.
+An Overlay (`docs/reference/vocabulary.md#overlay`) is authorable — `diagram.overlays` is in the schema and reaches the runtime — and until this decision neither outlet drew one from an authored document.
 
-Both outlets scoped a Graphic to a [Scene](../reference/vocabulary.md#scene). The static renderer defaulted `visibility.graphics` to `'scene'` and resolved the visible set from the selected Scene's `graphic`; the interactive Diagram drew `config.diagram.overlays` only while editing and otherwise drew the Scene's Graphic alone. [Present](../reference/vocabulary.md#present) passes that one Graphic down.
+Both outlets scoped a Graphic to a Scene (`docs/reference/vocabulary.md#scene`). The static renderer defaulted `visibility.graphics` to `'scene'` and resolved the visible set from the selected Scene's `graphic`; the interactive Diagram drew `config.diagram.overlays` only while editing and otherwise drew the Scene's Graphic alone. Present (`docs/reference/vocabulary.md#present`) passes that one Graphic down.
 
 The scoping was unreachable from authored data. `sceneShape` is a `strictObject` with no `graphic` key, so `SequenceScene.graphic` can only be set by a host constructing a model in code. An authored Scene therefore names no Graphic, the scene-scoped set is always empty for an authored document, and `infoschematics render` — which passes no options at all — could never emit one. The declaration was authorable, validated, counted by the coverage check, and in no picture.
 

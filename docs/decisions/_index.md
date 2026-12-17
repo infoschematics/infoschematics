@@ -2,7 +2,7 @@
 
 Decision Records explain why Infoschematics has its current shape. They are ordered as the product was revealed rather than by subject: the foundation first, then the document and the layers that own it, then what each outlet decides for itself, then the outputs, the Producer's surfaces, and the whole drawing. Every record depends only on records above it, so reading top to bottom never asks you to take a later decision on trust. Each is a concise living decision; delivery history belongs in roadmap records and Git.
 
-Supporting material lives in [`references/`](references/), inside this directory so a record cites it as a sibling rather than reaching outside the collection. It holds surveys, evidence tables, and anything else a record wants to point at — the survey of adjacent projects is there under [`related-tools.md`](references/related-tools.md). Those files are not Decision Records and are not entries in the list below: every record still reads completely without following a link to one. PDR-INFOSCHEMATICS-003, listed below, governs what the survey is for.
+Supporting material, such as the survey of adjacent projects, lives in `docs/reference/`, outside this collection, and a record names it by its path rather than linking to it. Those files are not Decision Records and are not entries in the list below: every record still reads completely without following one. PDR-INFOSCHEMATICS-003, listed below, governs what the survey is for.
 
 ## Product foundation
 

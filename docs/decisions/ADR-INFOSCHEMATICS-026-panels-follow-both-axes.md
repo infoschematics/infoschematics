@@ -12,9 +12,9 @@ ki-decision-depends-on: [PDR-INFOSCHEMATICS-001, ADR-INFOSCHEMATICS-025]
 
 ## Context
 
-Studio's panel dock collapses to a forty-eight pixel rail, remembers that choice per document in `localStorage`, and defaults to collapsed. [`PRESENT-009`](../specs/presentation.md) designed that layout for [Present](../reference/vocabulary.md#present): the Infoschematic takes the whole window, and the rail keeps Architectural Scope, Flow Family and Sequence controls reachable so an audience-facing diagram can still be filtered.
+Studio's panel dock collapses to a forty-eight pixel rail, remembers that choice per document in `localStorage`, and defaults to collapsed. `PRESENT-009` (`docs/specs/presentation.md`) designed that layout for Present (`docs/reference/vocabulary.md#present`): the Infoschematic takes the whole window, and the rail keeps Architectural Scope, Flow Family and Sequence controls reachable so an audience-facing diagram can still be filtered.
 
-[Design](../reference/vocabulary.md#design) and [Direct](../reference/vocabulary.md#direct) inherited the geometry of that layout and none of its content. `PanelRail` returns nothing outside Present, and collapse is a cascade state over a mounted [Details panel](../reference/vocabulary.md#details-panel) rather than a render branch, so a [Producer](../reference/vocabulary.md#producer) entering Design collapsed got an empty column beside a diagram whose properties, tools, interaction-layer controls and change set were all `display: none`. The only way back was the title bar. A dead `.panel-rail .rail-restore` rule in the stylesheet, used by no component, suggests someone once meant to put at least a restore button there.
+Design (`docs/reference/vocabulary.md#design`) and Direct (`docs/reference/vocabulary.md#direct`) inherited the geometry of that layout and none of its content. `PanelRail` returns nothing outside Present, and collapse is a cascade state over a mounted Details panel (`docs/reference/vocabulary.md#details-panel`) rather than a render branch, so a Producer (`docs/reference/vocabulary.md#producer`) entering Design collapsed got an empty column beside a diagram whose properties, tools, interaction-layer controls and change set were all `display: none`. The only way back was the title bar. A dead `.panel-rail .rail-restore` rule in the stylesheet, used by no component, suggests someone once meant to put at least a restore button there.
 
 There are two ways to fix that, and they are not variants of one change.
 
@@ -28,7 +28,7 @@ Separately, the tab the dock lands on was already wrong. `sourceOpen` is plain c
 
 ## Decision
 
-Two axes carry the Producer's position, not one. Whether a [Producer](../reference/vocabulary.md#producer) is producing is one question; which workspace — `design` or `direct` — they are in is another. Each clause below depends on one of them, and the panels follow both.
+Two axes carry the Producer's position, not one. Whether a Producer (`docs/reference/vocabulary.md#producer`) is producing is one question; which workspace — `design` or `direct` — they are in is another. Each clause below depends on one of them, and the panels follow both.
 
 The collapsed rail is a Present affordance. It carries Present's compact filters and gains no Producer branch, and the dead `.panel-rail .rail-restore` rule is removed rather than given a component to style.
 
@@ -42,7 +42,7 @@ Two lifetimes, not three: `localStorage` for what a Producer chose for the docum
 
 ## Consequences
 
-Taking up the tools lands a Producer somewhere they can work, and the empty-rail dead end is gone. What replaces it is stated rather than implied: `PRESENT-009` now scopes the collapsed layout to Present, and [`DESIGN-021`](../specs/design-session.md) owns what a Producer workspace does to the dock on entry.
+Taking up the tools lands a Producer somewhere they can work, and the empty-rail dead end is gone. What replaces it is stated rather than implied: `PRESENT-009` now scopes the collapsed layout to Present, and `DESIGN-021` (`docs/specs/design-session.md`) owns what a Producer workspace does to the dock on entry.
 
 The cost is the one the alternative would have avoided. A Producer who prefers to work in Design with the dock collapsed reopens it on every entry, because nothing remembers that preference per workspace. That is deliberate, and it is the cheap end of the trade: the dock is one keystroke away, whereas the state this replaces was unreachable except through a control in a different region of the window.
 

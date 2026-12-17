@@ -12,7 +12,7 @@ ki-decision-depends-on: [PDR-INFOSCHEMATICS-001, ADR-INFOSCHEMATICS-017, ADR-INF
 
 ## Context
 
-Everything downstream of an authored [Infoschematic](../reference/vocabulary.md#infoschematic) exists: the Diagram draws it, `infoschematics render` emits it, Present shows it, Studio edits it, and `infoschematics check` says what its drawing gets wrong. The first step does not. A newcomer starts from a blank serialisable definition, which is a blank page and a vocabulary at the same time.
+Everything downstream of an authored Infoschematic (`docs/reference/vocabulary.md#infoschematic`) exists: the Diagram draws it, `infoschematics render` emits it, Present shows it, Studio edits it, and `infoschematics check` says what its drawing gets wrong. The first step does not. A newcomer starts from a blank serialisable definition, which is a blank page and a vocabulary at the same time.
 
 A generating model can take that step, and the product has no automatic layout to place what it generates. Adjacent agent-authored diagram tools show that none is needed: a model places parts acceptably when it commits to a representation pattern before placing anything, writes a candidate rather than reasoning about coordinates in prose, and repairs against a checker one diagnosed thing at a time. The pattern is this repository's representation guidance, and the checker is [ADR-INFOSCHEMATICS-036](ADR-INFOSCHEMATICS-036-a-checker-measures-a-drawing-and-never-repairs-it.md).
 

@@ -12,7 +12,7 @@ ki-decision-depends-on: [ADR-INFOSCHEMATICS-012, ADR-INFOSCHEMATICS-024]
 
 ## Context
 
-[`ADR-INFOSCHEMATICS-024`](ADR-INFOSCHEMATICS-024-name-dynamics-in-the-document.md) gave a document a vocabulary of named [Diagram Dynamics](../reference/vocabulary.md#diagram-dynamic) and kept every depiction choice out of it: no duration, easing, colour, selector, callback, timer, or renderer component. It named the finite kind list as the deliberate cost, and said a third kind would be a decision with its own static and accessible obligations rather than a configuration value.
+[`ADR-INFOSCHEMATICS-024`](ADR-INFOSCHEMATICS-024-name-dynamics-in-the-document.md) gave a document a vocabulary of named Diagram Dynamics (`docs/reference/vocabulary.md#diagram-dynamic`) and kept every depiction choice out of it: no duration, easing, colour, selector, callback, timer, or renderer component. It named the finite kind list as the deliberate cost, and said a third kind would be a decision with its own static and accessible obligations rather than a configuration value.
 
 Two asks have since arrived from the same rehearsal, the IBC 2026 5G-EMERGE walkthrough, and they are not the same ask.
 
@@ -26,7 +26,7 @@ Answering it twice is the real hazard. Each ask has an obvious local answer: a `
 
 An authored Dynamic may state **what the change is**, including whether it is an event or a state. It may not state **how a renderer carries it**.
 
-The dividing question is whether a [Producer](../reference/vocabulary.md#producer) would say the thing out loud while presenting. "Segments were published" and "we are on this stage" are both things they would say, and both are properties of the change itself, legible in review before any wiring exists. "Pulse for nine hundred milliseconds", "run a mark clockwise round the perimeter", "ease out" are things only a renderer would say; a document that carried them would make every renderer that cannot animate a degraded case of the authored intent rather than a realisation of it.
+The dividing question is whether a Producer (`docs/reference/vocabulary.md#producer`) would say the thing out loud while presenting. "Segments were published" and "we are on this stage" are both things they would say, and both are properties of the change itself, legible in review before any wiring exists. "Pulse for nine hundred milliseconds", "run a mark clockwise round the perimeter", "ease out" are things only a renderer would say; a document that carried them would make every renderer that cannot animate a degraded case of the authored intent rather than a realisation of it.
 
 That test settles both asks.
 
@@ -46,7 +46,7 @@ Still output does not distinguish held from finite. A single frame has no time t
 
 The announcement says the Dynamic's label once, when the occurrence is accepted, and says nothing when the hold ends. A state's ending is the absence of the treatment, not a new event, and an utterance per ending would make a presenter's every withdrawal a spoken interruption.
 
-Studio's rehearsal becomes a toggle for a state-depicting Dynamic and stays momentary for an event. A held Dynamic has no end of its own, so a momentary control would start something the [Producer controls](../reference/vocabulary.md#producer-controls) could not stop, and `aria-pressed` on that button would claim a state that was true for nine hundred milliseconds. Pressing a pressed held Dynamic withdraws its occurrence, which is the host withdrawal the contract already requires, so rehearsal exercises the real ending rather than a Studio-only one.
+Studio's rehearsal becomes a toggle for a state-depicting Dynamic and stays momentary for an event. A held Dynamic has no end of its own, so a momentary control would start something the Producer controls (`docs/reference/vocabulary.md#producer-controls`) could not stop, and `aria-pressed` on that button would claim a state that was true for nine hundred milliseconds. Pressing a pressed held Dynamic withdraws its occurrence, which is the host withdrawal the contract already requires, so rehearsal exercises the real ending rather than a Studio-only one.
 
 The travelling interpretation is unauthored, but it is not unconstrained. Being a renderer's choice means a renderer may decline it; it does not mean a renderer may decide freely what it costs a reader. The same obligations apply, and the answers are these.
 

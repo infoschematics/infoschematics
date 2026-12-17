@@ -12,7 +12,7 @@ ki-decision-depends-on: [PDR-INFOSCHEMATICS-001]
 
 ## Context
 
-An [Adapter Card](../reference/vocabulary.md#adapter-card) names the Card it wraps in authored data, which `DIAGRAM-005` requires and no proximity rule substitutes for. Where it is drawn was never settled in the contract, and the two renderers answered it differently. The interactive Diagram derives the clasp box from the Card it holds wherever that Card has got to, and ignores the adapter's authored `bounds` entirely; the static renderer read those bounds and painted a rectangle at them.
+An Adapter Card (`docs/reference/vocabulary.md#adapter-card`) names the Card it wraps in authored data, which `DIAGRAM-005` requires and no proximity rule substitutes for. Where it is drawn was never settled in the contract, and the two renderers answered it differently. The interactive Diagram derives the clasp box from the Card it holds wherever that Card has got to, and ignores the adapter's authored `bounds` entirely; the static renderer read those bounds and painted a rectangle at them.
 
 They agreed only by coincidence. `ADPT-01` in `examples/is-showcase/` is authored at `860 220 260 120`, which is exactly the box derived from `CARD-03`, so the divergence was invisible in the one document in the repository that composes an adapter at all. Any other authored box and the same adapter appears in two places depending on which outlet drew it.
 
@@ -36,4 +36,4 @@ The static renderer now draws the notation, so `examples/is-showcase/` no longer
 
 An element emphasis over an Adapter Card takes the derived box in both renderers, because the emphasis geometry is the box the element was drawn at, and there is now one answer to what that is.
 
-An adapter whose held Card a rendering did not draw — filtered by [Scope](../reference/vocabulary.md#scope) or dropped by a [Scene](../reference/vocabulary.md#scene)'s focus — is not drawn at all. There is no box to derive, and a clasp with nothing in it states a relationship to something absent.
+An adapter whose held Card a rendering did not draw — filtered by Scope (`docs/reference/vocabulary.md#scope`) or dropped by a Scene (`docs/reference/vocabulary.md#scene`)'s focus — is not drawn at all. There is no box to derive, and a clasp with nothing in it states a relationship to something absent.
