@@ -10,10 +10,6 @@
     {
       "pattern": "infoschematics.info",
       "custom_domain": true
-    },
-    {
-      "pattern": "www.infoschematics.info",
-      "custom_domain": true
     }
   ],
   "workers_dev": false,

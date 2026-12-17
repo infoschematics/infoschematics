@@ -10,10 +10,7 @@ The `workers.dev` subdomain does **not** serve: both the workers.dev route and p
 
 ## Custom domains and redirects
 
-Two custom domains are attached to the Worker, created by the `routes` declarations in `wrangler.jsonc` (`custom_domain: true`); Cloudflare manages their DNS records automatically:
-
-- `infoschematics.info`
-- `www.infoschematics.info`
+One custom domain, the apex `infoschematics.info`, is attached to the Worker, created by the `routes` declaration in `wrangler.jsonc` (`custom_domain: true`); Cloudflare manages its DNS record automatically. `www.infoschematics.info` is not a Worker custom domain (WWW-REDIRECT a): its DNS record is a proxied `AAAA` record at `100::`, which exists only so the redirect rule can answer.
 
 A zone-level redirect rule (`infoschematics.info` → Rules → Redirect Rules → **`www → apex`**) sends `www.infoschematics.info` to the apex:
 
