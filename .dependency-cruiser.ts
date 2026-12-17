@@ -30,8 +30,24 @@ const testFile = '\\.test\\.[cm]?[jt]sx?$'
 /** React, however the installer laid it out, and however it was written. */
 const reactRuntime = '(^|/)node_modules/react(-dom)?/|^react(-dom)?(/|$)'
 
+/**
+ * Member-root tool configuration (build, Vite, Vitest) runs at build and test time and
+ * legitimately reaches repository scripts and the toolchain, so ownership rules do not
+ * apply to it. The cycle and resolution rules, whose `from` is empty, still do.
+ */
+const toolConfig = '^(packages|apps|examples)/[^/]+/(build|vite\\.config|vitest(\\.browser)?\\.config)\\.ts$'
+
+/** Exempt member-root tool configuration from every rule that names a `from` path. */
+const exemptToolConfig = (rules: IConfiguration['forbidden']): IConfiguration['forbidden'] =>
+  rules?.map((rule) => {
+    const { path, pathNot } = rule.from
+    if (path === undefined) return rule
+    const excluded = pathNot === undefined ? toolConfig : `${[pathNot].flat().join('|')}|${toolConfig}`
+    return { ...rule, from: { ...rule.from, pathNot: excluded } }
+  })
+
 const config: IConfiguration = {
-  forbidden: [
+  forbidden: exemptToolConfig([
     {
       name: 'no-circular',
       comment: 'A cycle is two owners disagreeing about who is on top.',
@@ -214,7 +230,7 @@ const config: IConfiguration = {
       from: { path: '^(packages|apps|examples)/', pathNot: `${testFile}|\\.d\\.ts$` },
       to: { dependencyTypes: ['npm-dev'] }
     }
-  ],
+  ]),
   options: {
     doNotFollow: { path: 'node_modules' },
     tsConfig: { fileName: 'tsconfig.json' },
