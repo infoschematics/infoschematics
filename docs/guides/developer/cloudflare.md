@@ -2,7 +2,7 @@
 
 This is the one guide for every Cloudflare aspect of this repository. The split rule: [`apps/site/wrangler.jsonc`](../../../apps/site/wrangler.jsonc) owns everything it can express — the Worker name (`info-infoschematics`, the hostname reversed, as every Personal-account Worker is named), the served assets directory, single-page-application not-found handling, both custom-domain routes, and observability. This guide records only the dashboard-owned settings, as the exact values an operator enters, so the dashboard can be reconstructed from the repository alone. A dashboard change and its edit to this guide travel together.
 
-The Worker lives in the **Kit** Cloudflare account (`08c2b231fcf136f225cdb985fd3ac196`), which also manages DNS for the `infoschematics.info` zone.
+The Worker lives in the **Kit** Cloudflare account (`08c2b231fcf136f225cdb985fd3ac196`), but the `infoschematics.info` zone, and so its DNS and the redirect rule below, is in the Knowledge Islands Cloudflare account, not the Personal one.
 
 ## workers.dev
 
