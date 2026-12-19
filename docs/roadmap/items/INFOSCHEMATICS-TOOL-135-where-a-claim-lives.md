@@ -41,7 +41,7 @@ It does not change the model, any package, the specification corpus under `docs/
 
 ## Plan and progress
 
-Held in the work package of `work/hnr.apex`, in its change document [Where a claim lives: plan and progress (21)](https://github.com/krisb/ki-cairn-store/blob/main/work/hnr/hnr.apex/21-infoschematics-record-plan.change.md); the sections that stood here moved there on 17 December 2026 with their content unchanged, and the open question where the vocabulary lives (VOCAB-HOME) is raised there.
+Held in the work package of `work/hnr.apex`, in its change document [Where a claim lives: plan and progress (21)](https://github.com/krisb/ki-cairn-store/blob/main/work/hnr/hnr.apex/21-infoschematics-record-plan.change.md); the sections that stood here moved there on 17 December 2026; the vocabulary's home is decided (it stays), and the change documents now hold only the steps still open.
 
 ## Discussion
 
