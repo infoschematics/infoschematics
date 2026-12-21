@@ -26,6 +26,58 @@
       ],
       "outputs": ["dist/**"]
     },
+    "@infoschematics/is-blank#build": {
+      "dependsOn": ["^build", "//#self:cli:link"],
+      "inputs": [
+        "src/**",
+        "!src/**/*.test.ts",
+        "!src/**/*.test.tsx",
+        "infoschematic.yaml",
+        "package.json",
+        "tsconfig.build.json",
+        "build.ts"
+      ],
+      "outputs": ["dist/**"]
+    },
+    "@infoschematics/is-infoschematics#build": {
+      "dependsOn": ["^build", "//#self:cli:link"],
+      "inputs": [
+        "src/**",
+        "!src/**/*.test.ts",
+        "!src/**/*.test.tsx",
+        "infoschematic.yaml",
+        "package.json",
+        "tsconfig.build.json",
+        "build.ts"
+      ],
+      "outputs": ["dist/**"]
+    },
+    "@infoschematics/is-showcase#build": {
+      "dependsOn": ["^build", "//#self:cli:link"],
+      "inputs": [
+        "src/**",
+        "!src/**/*.test.ts",
+        "!src/**/*.test.tsx",
+        "infoschematic.yaml",
+        "package.json",
+        "tsconfig.build.json",
+        "build.ts"
+      ],
+      "outputs": ["dist/**"]
+    },
+    "@infoschematics/is-system#build": {
+      "dependsOn": ["^build", "//#self:cli:link"],
+      "inputs": [
+        "src/**",
+        "!src/**/*.test.ts",
+        "!src/**/*.test.tsx",
+        "infoschematic.yaml",
+        "package.json",
+        "tsconfig.build.json",
+        "build.ts"
+      ],
+      "outputs": ["dist/**"]
+    },
     "@infoschematics/site#build": {
       "dependsOn": ["^build"],
       "inputs": ["$TURBO_DEFAULT$"],
@@ -173,6 +225,10 @@
         "turbo.json",
         "vite.config.ts"
       ]
+    },
+    "//#self:cli:link": {
+      "dependsOn": ["@infoschematics/cli#build"],
+      "cache": false
     }
   }
 }
