@@ -37,4 +37,4 @@ Found on 2026-10-04 while delivering [INFOSCHEMATICS-TOOL-137](https://github.co
 
 ### Why it was captured rather than fixed
 
-Captured rather than fixed under TOOL-137 because the fix is a renderer change outside that record's boundary, in a file under concurrent change at the time.
+Not fixed under TOOL-137 because the fix is a renderer change outside that record's boundary, in a file under concurrent change at the time.

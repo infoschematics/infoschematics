@@ -33,7 +33,7 @@ The unit of an authored Scene `duration` as the runtime reads it, in Studio's Pr
 
 ### Origin
 
-Captured on 2026-10-04 by the agent delivering `INFOSCHEMATICS-TOOL-142`, which needed a real-browser look at a finite emphasis and could only take one by holding the Story still. Not fixed there because it is a runtime change outside that record's boundary, which authors one Dynamic into an example.
+Found while delivering `INFOSCHEMATICS-TOOL-142`, which needed a real-browser look at a finite emphasis and could only take one by holding the Story still. Not fixed there because it is a runtime change outside that record's boundary, which authors one Dynamic into an example.
 
 ### Open questions
 

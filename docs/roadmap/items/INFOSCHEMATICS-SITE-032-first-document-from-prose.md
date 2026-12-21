@@ -33,4 +33,4 @@ Consumer prose only: where the on-ramp sits in the guide journey, how a reader i
 
 ### Origin
 
-Captured on 2026-10-04 while delivering `INFOSCHEMATICS-TOOL-107`. `apps/site/content/authoring.md` was being changed concurrently by `INFOSCHEMATICS-TOOL-129`, which is a second reason the feature item did not touch it.
+Found while delivering `INFOSCHEMATICS-TOOL-107`. `apps/site/content/authoring.md` was being changed concurrently by `INFOSCHEMATICS-TOOL-129`, which is a second reason the feature item did not touch it.
