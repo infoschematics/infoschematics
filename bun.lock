@@ -14,7 +14,7 @@
         "@vitejs/plugin-react": "^6.3.1",
         "@vitest/browser-playwright": "^5.1.2",
         "dependency-cruiser": "^18.9.1",
-        "knip": "6.54.0",
+        "knip": "6.55.0",
         "lint-staged": "^17.7.0",
         "playwright": "^1.65.2",
         "react": "^19.3.1",
@@ -733,9 +733,9 @@
 
     "@swc/helpers": ["@swc/helpers@0.5.24", "", {}, "sha512-6tcXo4kA8HgGO7AVmawB57RYi/piBPYVHVcO6dXjX+SZw8GoHmi262sp4v2Ha2kNP9Cx84qei27yT+fjS1lxgg=="],
 
-    "@tanstack/virtual-core": ["@tanstack/virtual-core@3.19.17", "", {}, "sha512-oPqgWxdEaEVPdksi76yQ0IuLWA/mPv/ThES3pbTVicrnHOhDAYJMWOrigfPwgTZO0LrebMM/TEW8/VqZWpNCrw=="],
+    "@tanstack/virtual-core": ["@tanstack/virtual-core@3.19.18", "", {}, "sha512-eCo0yRicea950qwaMAfBczxudYqCh0JSoBsbB0/B/U0mJVd57L2unCsynRSTB5nuiBI6gXCT79YO3tnE7hsasQ=="],
 
-    "@tanstack/vue-virtual": ["@tanstack/vue-virtual@3.13.58", "", { "dependencies": { "@tanstack/virtual-core": "3.19.17" }, "peerDependencies": { "vue": "^2.7.0 || ^3.0.0" } }, "sha512-/dsSFmFXcNHI3+USmErugl8Ne/XrrqbGiq2aaJKercdKq+0XYiNTEhXoHeHNjKaS9lYUAR0V72upf/ZUQQ2Xyw=="],
+    "@tanstack/vue-virtual": ["@tanstack/vue-virtual@3.13.59", "", { "dependencies": { "@tanstack/virtual-core": "3.19.18" }, "peerDependencies": { "vue": "^2.7.0 || ^3.0.0" } }, "sha512-23z0uAp9evN8Iyb7EIl4McgMSohKvKq4wdmXB4XYgQYgW4SbpkJSQp/v9jo4Fa8lSqslE5LNWcc6bLpyFr5amg=="],
 
     "@turbo/darwin-64": ["@turbo/darwin-64@2.11.14", "", { "os": "darwin", "cpu": "x64" }, "sha512-ti7YYdhZf2RemBVwDAl1fp3GfpnmSX/mT6tfMzAroFhg6r/b4fB+bTUGLCH8sHDe4Bg2uy91mM4ASsrc84NDRg=="],
 
@@ -1161,7 +1161,7 @@
 
     "kleur": ["kleur@3.0.3", "", {}, "sha512-eTIzlVOSUR+JxdDFepEYcBMtZ9Qqdef+rnzWdRZuMbOywu5tO2w2N7rqjoANZ5k9vywhL6Br1VRjUIgTQx4E8w=="],
 
-    "knip": ["knip@6.54.0", "", { "dependencies": { "formatly": "^0.12.3", "get-tsconfig": "4.14.6", "globster": "^1.0.1", "jiti": "^2.7.0", "oxc-parser": "^0.161.0", "oxc-resolver": "11.25.0", "picomatch": "^4.0.7", "smol-toml": "^1.9.1", "strip-json-comments": "5.0.3", "unbash": "^6.0.5", "yaml": "^2.9.1" }, "bin": { "knip": "bin/knip.js", "knip-bun": "bin/knip-bun.js" } }, "sha512-RRTgdAqE2ejZCX/6MnYhL6Id/orW4ZFPawukRbO6NKcuTyxBWnw2t8JOX2PfIhf+N2cBOGlMmochxVLJl1GMlg=="],
+    "knip": ["knip@6.55.0", "", { "dependencies": { "formatly": "^0.12.3", "get-tsconfig": "4.14.6", "globster": "^1.0.1", "jiti": "^2.7.0", "oxc-parser": "^0.161.0", "oxc-resolver": "11.25.0", "picomatch": "^4.0.7", "smol-toml": "^1.9.1", "strip-json-comments": "5.0.3", "unbash": "^6.0.5", "yaml": "^2.9.1" }, "bin": { "knip": "bin/knip.js", "knip-bun": "bin/knip-bun.js" } }, "sha512-in9W70/o85y4Ogy060DARmwvzVkvqfurrVX0yOyOFyMV2qlqVXIAt9GumiG5pIH1WfK5ZjUZllLNQ253N5HxXQ=="],
 
     "lightningcss": ["lightningcss@1.33.0", "", { "dependencies": { "detect-libc": "^2.0.3" }, "optionalDependencies": { "lightningcss-android-arm64": "1.33.0", "lightningcss-darwin-arm64": "1.33.0", "lightningcss-darwin-x64": "1.33.0", "lightningcss-freebsd-x64": "1.33.0", "lightningcss-linux-arm-gnueabihf": "1.33.0", "lightningcss-linux-arm64-gnu": "1.33.0", "lightningcss-linux-arm64-musl": "1.33.0", "lightningcss-linux-x64-gnu": "1.33.0", "lightningcss-linux-x64-musl": "1.33.0", "lightningcss-win32-arm64-msvc": "1.33.0", "lightningcss-win32-x64-msvc": "1.33.0" } }, "sha512-WkUDrojuJs0xkgGf2udWxa3yGBRxPtxUkB79i6aCZLRgc7PM8fZe9TosfPDcvEpQZbuFASnHYmRLBLUbmLOIIA=="],
 
