@@ -16,7 +16,7 @@ ki-blocks: []
 ki-blocked-by: []
 ki-baseline-ref: a7b186329c71e6f8936ecf9ee652e04c13a16da6
 ki-created-at: 2026-09-23T17:10:00Z
-ki-updated-at: 2026-12-17T18:12:00Z
+ki-updated-at: 2026-12-24T08:40:00Z
 ---
 
 # Where a claim lives
@@ -41,7 +41,40 @@ It does not change the model, any package, the specification corpus under `docs/
 
 ## Plan and progress
 
-Held in the work package of `work/hnr.apex`, in its change document [Where a claim lives: plan and progress (21)](https://github.com/krisb/ki-cairn-store/blob/main/work/hnr/hnr.apex/21-infoschematics-record-plan.change.md); the sections that stood here moved there on 17 December 2026; the vocabulary's home is decided (it stays), and the change documents now hold only the steps still open.
+The record holds its own plan again; it came back from the work package of `work/hnr.apex` on 24 December 2026, where the change documents 21 to 24 held it from 17 December. The vocabulary's home is decided: it stays at `docs/reference/vocabulary.md` with its published address, and `KDR-INFOSCHEMATICS-001` keeps governing it. The design documents, guides and glossary have been read against the records once; what is left is the visual-language read and a few checks.
+
+### Steps
+
+1. [ ] Read `design-visual-language.md` and the Visual token boundary section of `design-architecture.md` against the records, now that INFOSCHEMATICS-TOOL-129 has landed, and list each outgrown statement under Drift list as it is made, never only in the session.
+2. [ ] Repair those statements, or delete the passage where a record or specification now holds the claim; settle U1 below.
+3. [ ] Decide whether `docs/reference/` still names a distinct kind of document, and merge it away if not.
+4. [ ] Look at every site route whose source document moved in a real browser per `AGENTS.md`; a route that resolves is no evidence that the page reads.
+
+### Current state
+
+- **Design documents.** `design-architecture.md`, `design-view-present.md`, `design-view-studio.md` and `design-visual-language.md` sit in `docs/reference/` and are published under `/docs/approach/` through `apps/site/src/routes.ts`. Four records point to them: `ADR-INFOSCHEMATICS-004` to the architecture, `-011` to the visual language, `-018` to Present and `-025` to Studio. Three of the four have been read against the records and repaired; the visual-language read is open.
+- **Guides.** `docs/guides/` is split by audience, host application developers and repository maintainers. None duplicates the Site-owned consumer journey. The one contradiction, renderer property-schema versions between `host-integrating-renderers.md` and the Site's `react-integration.md`, is captured as `INFOSCHEMATICS-TOOL-136`.
+- **Vocabulary.** A 130-line glossary of table rows with explicit anchors; 107 citations resolve to 27 anchors, held by three tests (`scripts/vocabulary-citations.test.ts`, `vocabulary-drift.test.ts`, `vocabulary-terms.test.ts`). It stays where it is: a Decision Record body is capped at 200 to 500 words and is meant to be rewritten freely, which suits neither 27 anchors that 107 citations depend on nor a public page the site renders as "Terminology".
+- **Related records.** `INFOSCHEMATICS-TOOL-144` (a record's stale evidence) and `-145` (a fifth target kind) came out of the read and are their own records; `EDIT-014` was fixed under `INFOSCHEMATICS-TOOL-147`.
+
+### Drift list
+
+Three statements in `design-architecture.md` wait for the visual-language read; find them by content:
+
+- A8. The `visualTokens` groups named, `canvas.surfaces`, `canvas.text` and `canvas.output`, no longer exist; the manifest holds `geometry`, `artwork`, `ink`, `paint`, `arrowhead`, `flows`, `emphasis`, `focus`, `selection`, `metrics` and `typography` under `canvas`, plus a top-level `chrome`.
+- A9. The generated CSS is described as one `--infoschematic-canvas-*` namespace; it also emits `--infoschematic-chrome-paint-*`.
+- A10. Present and Studio chrome are said to stay with each View and the manifest to introduce no theming; chrome paint is now one manifest palette per colour scheme, which `ADR-INFOSCHEMATICS-037` records.
+- U1 (needs a reading of intent). "Compatibility-only Studio source-edit projections remain explicitly named until the document-edit protocol owns them." The protocol exists (`ADR-INFOSCHEMATICS-019`), yet `projectStudioDocumentOperations` still takes a `compatibilityConfig`. Left unchanged.
+
+`design-visual-language.md` has had no residual read since its rewrite.
+
+### Files, verification and impact
+
+**Files.** `docs/reference/design-*.md`, `docs/guides/**`, `apps/site/src/routes.ts` and the records that cite a design document. The vocabulary and its checks do not change.
+
+**Verification.** `bun run self:check`, which carries the three vocabulary checks and the site build; `ki repo audit --skill ki-guides --repo .` over the guides; a browser capture into `reports/` for each route whose source moved. No citation may resolve to a missing document or a moved anchor.
+
+**Impact.** No Decision Record is expected: a new one is needed only if the read finds a decision never taken, and that goes in as its own record. No specification changes; a specification found wrong is captured as its own record. A product defect found becomes its own record.
 
 ## Discussion
 
