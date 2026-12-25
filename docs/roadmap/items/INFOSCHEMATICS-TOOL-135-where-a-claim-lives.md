@@ -88,4 +88,4 @@ Adopted into Now on 2026-09-23 at the request that this be handled as a Now-hori
 
 ### Put on hold
 
-7 December 2026: put on hold on Kris's answer HOLD-IN-PROGRESS a, in Moss's regroup of the territory for maintenance. Status and baseline kept. Release: Kris picks the record up.
+On hold. Status and baseline kept. Release: Kris picks the record up.

@@ -39,7 +39,7 @@ A Studio with no `onDocumentChange` no longer draws a Card made from the control
 
 A defect in creation is now one defect. `INFOSCHEMATICS-TOOL-104`, `-105` and `-106` would each have been found from either surface, and the browser case added with this record asserts the property directly: a Card made from the control appears in the document the host holds, carries a code issued from the document's own register, and leaves again on undo.
 
-The change pane gets simpler and more honest. It previously had a `map: 'cards'` origin listing creations that were not going anywhere; every creation it now lists is one the document will receive.
+The change pane is simple and honest: it has no `map: 'cards'` origin, and every creation it lists is one the document will receive.
 
 Persisted drafts are affected. A stored draft holding a `cards` map is ignored by `normaliseEditorDraft` rather than migrated — those entries described creations that never reached a document, so there is nothing to carry forward, and the Producer sees the document they actually have.
 
