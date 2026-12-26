@@ -5,6 +5,6 @@
   "description": "Install root for the dependency-boundary checker, which needs a TypeScript dependency-cruiser can drive. Not a workspace member, and nothing else resolves it.",
   "dependencies": {
     "dependency-cruiser": "^18.9.1",
-    "typescript": "^7.1.2"
+    "typescript": "^6.0.3"
   }
 }

@@ -8,8 +8,8 @@
     "@infoschematics/view-canvas": "0.1.0",
     "@infoschematics/view-model": "0.1.0",
     "@infoschematics/view-present": "0.1.0",
-    "@scalar/api-reference-react": "^0.9.103",
-    "lucide-react": "^1.89.0"
+    "@scalar/api-reference-react": "^0.9.104",
+    "lucide-react": "^1.91.0"
   },
   "engines": {
     "node": ">=22"
