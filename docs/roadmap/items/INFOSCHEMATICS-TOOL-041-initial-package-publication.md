@@ -3,19 +3,16 @@ ki-id: INFOSCHEMATICS-TOOL-041
 ki-area: TOOL
 title: Initial package publication
 ki-kind: deliver
-ki-horizon: hold
-ki-hold:
-  reason: waiting-for
-  condition: npm scope ownership and trusted publishing are confirmed for every public package, the dependency-closed version set is named, the release commit is clean and verified, and the owner explicitly authorises the publication run
 ki-project: infoschematics
 ki-size: m
 ki-assignee: work/hnr.apex
-ki-status: draft
+ki-status: cancelled
+ki-resolution: returned
 ki-blocks: []
 ki-blocked-by: []
 ki-baseline-ref: null
 ki-created-at: 2026-09-13T15:39:09Z
-ki-updated-at: 2026-12-03T18:30:00Z
+ki-updated-at: 2026-12-27T16:20:45Z
 ---
 
 # Initial package publication
@@ -39,6 +36,10 @@ Move this item to Next only when npm scope ownership and trusted-publishing conf
 ## Release shape
 
 When unblocked, shape one execution plan from the release guide that runs local verification, inspects each packed tarball, publishes in dependency order, verifies registry installation from a clean consumer, records exact versions and provenance, and stops on the first failure. A partial publication is repaired forward; published versions are never overwritten.
+
+## Cancelled
+
+Returned to ideas: this is an idea rather than roadmap work. It waits in the Harbour of `hnr-principal`, at `+/_harbour/publish-the-infoschematics-packages.md`. Nothing is delivered or outstanding under this record.
 
 ## Discussion
 

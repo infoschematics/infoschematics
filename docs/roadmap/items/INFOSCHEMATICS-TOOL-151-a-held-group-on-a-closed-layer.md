@@ -5,12 +5,13 @@ title: Held group, closed layer
 ki-project: infoschematics
 ki-size: s
 ki-assignee: work/hnr.apex
-ki-status: triage
+ki-status: cancelled
+ki-resolution: returned
 ki-blocks: []
 ki-blocked-by: []
 ki-baseline-ref: null
 ki-created-at: 2026-11-01T23:02:00Z
-ki-updated-at: 2026-12-03T18:30:00Z
+ki-updated-at: 2026-12-27T16:20:45Z
 ---
 
 # A held group on a closed layer
@@ -28,6 +29,10 @@ A draft of that case was written by an agent worktree around `INFOSCHEMATICS-TOO
 ## Boundary
 
 A rendered Studio browser case for a held group released when its interaction layer closes, sited in `DESIGN-015`'s matrix, and the Composition specification's Gaps entry updated to point at it. The second draft case comes in only if main has no bank-driven Point case. It does not change selection, grouping or layer behaviour.
+
+## Cancelled
+
+Returned to ideas: this is an idea rather than roadmap work. It waits in the Harbour of `hnr-principal`, at `+/_harbour/test-a-held-group-on-a-closed-layer.md`. Nothing is delivered or outstanding under this record.
 
 ## Discussion
 
