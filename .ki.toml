@@ -41,8 +41,7 @@ auto_memory = "disabled"
 # -----------------------------------------------------------------------------
 
 [skills.ki-repo-website]
-
-[skills.ki-repo-website-interactive]
+implementation = "interactive"
 
 [skills.ki-repo-website-cloudflare]
 
