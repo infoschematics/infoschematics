@@ -3,20 +3,16 @@ ki-id: INFOSCHEMATICS-TOOL-135
 ki-area: TOOL
 title: Where a claim lives
 ki-kind: deliver
-ki-horizon: hold
-ki-hold:
-  reason: waiting-for
-  condition: "Kris picks the record up."
-  review: 2027-01-07
 ki-project: infoschematics
 ki-size: l
 ki-assignee: work/hnr.apex
-ki-status: in-progress
+ki-status: cancelled
+ki-resolution: rejected
 ki-blocks: []
 ki-blocked-by: []
 ki-baseline-ref: a7b186329c71e6f8936ecf9ee652e04c13a16da6
 ki-created-at: 2026-09-23T17:10:00Z
-ki-updated-at: 2026-12-24T08:40:00Z
+ki-updated-at: 2026-12-27T19:57:34Z
 ---
 
 # Where a claim lives
@@ -75,6 +71,12 @@ Three statements in `design-architecture.md` wait for the visual-language read; 
 **Verification.** `bun run self:check`, which carries the three vocabulary checks and the site build; `ki repo audit --skill ki-guides --repo .` over the guides; a browser capture into `reports/` for each route whose source moved. No citation may resolve to a missing document or a moved anchor.
 
 **Impact.** No Decision Record is expected: a new one is needed only if the read finds a decision never taken, and that goes in as its own record. No specification changes; a specification found wrong is captured as its own record. A product defect found becomes its own record.
+
+## Cancelled
+
+Dropped in a cut of the roadmap: the work is not going to be done under this record. Anything already landed stays in the repository; what was still open is not carried forward, and this record's last revision keeps the detail.
+
+Outstanding and left as it is: the visual-language read of `design-visual-language.md` and the Visual token boundary section of `design-architecture.md`, the three outgrown statements A8, A9 and A10, the question U1, and whether `docs/reference/` still names a distinct kind of document.
 
 ## Discussion
 

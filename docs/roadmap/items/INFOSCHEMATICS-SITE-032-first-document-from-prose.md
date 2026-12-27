@@ -5,12 +5,13 @@ title: First document from prose
 ki-project: infoschematics
 ki-size: m
 ki-assignee: work/hnr.apex
-ki-status: triage
+ki-status: cancelled
+ki-resolution: rejected
 ki-blocks: []
 ki-blocked-by: []
 ki-baseline-ref: null
 ki-created-at: 2026-10-04T12:07:49Z
-ki-updated-at: 2026-12-03T18:30:00Z
+ki-updated-at: 2026-12-27T19:57:34Z
 ---
 
 # First document from prose
@@ -28,6 +29,10 @@ The consumer guide shows a newcomer how to get a first [Infoschematic](../../ref
 ## Boundary
 
 Consumer prose only: where the on-ramp sits in the guide journey, how a reader installs the skill in their runtime, what it produces and leaves unresolved, and the hand-off into the Playground's Source and Design views. It does not change the skill, the checker, or the Playground.
+
+## Cancelled
+
+Dropped in a cut of the roadmap: the work is not going to be done under this record. Anything already landed stays in the repository; what was still open is not carried forward, and this record's last revision keeps the detail.
 
 ## Discussion
 

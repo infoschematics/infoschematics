@@ -5,12 +5,13 @@ title: Arrival outlives its address
 ki-project: infoschematics
 ki-size: m
 ki-assignee: work/hnr.apex
-ki-status: triage
+ki-status: cancelled
+ki-resolution: rejected
 ki-blocks: []
 ki-blocked-by: []
 ki-baseline-ref: null
 ki-created-at: 2026-10-04T20:45:00Z
-ki-updated-at: 2026-12-03T18:30:00Z
+ki-updated-at: 2026-12-27T19:57:34Z
 ---
 
 # Arrival outlives its address
@@ -26,6 +27,10 @@ A reader who follows an address that does not resolve, after an earlier one that
 ## Boundary
 
 Whether a later unresolved address withdraws a standing arrival, and how that is shown. What is addressable and what arriving means stay with `ADR-INFOSCHEMATICS-041`; this may need an amendment to it rather than only a code change.
+
+## Cancelled
+
+Dropped in a cut of the roadmap: the work is not going to be done under this record. Anything already landed stays in the repository; what was still open is not carried forward, and this record's last revision keeps the detail.
 
 ## Discussion
 

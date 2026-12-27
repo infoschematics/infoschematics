@@ -5,12 +5,13 @@ title: An emphasis drawing nothing
 ki-project: infoschematics
 ki-size: s
 ki-assignee: work/hnr.apex
-ki-status: triage
+ki-status: cancelled
+ki-resolution: rejected
 ki-blocks: []
 ki-blocked-by: []
 ki-baseline-ref: null
 ki-created-at: 2026-10-04T12:34:00Z
-ki-updated-at: 2026-12-03T18:30:00Z
+ki-updated-at: 2026-12-27T19:57:34Z
 ---
 
 # An emphasis drawing nothing
@@ -28,6 +29,10 @@ Validation accepts an `emphasise-elements` Dynamic naming an Overlay Graphic, be
 ## Boundary
 
 The Canvas emphasis of an Overlay Graphic. It does not offer a Graphic a travelling mark: the record declines one, and changing that is a decision of its own. It does not change what still output draws, and it does not decide what a Graphic without stated bounds should be outlined by in still output, where none is drawn today; the Canvas places such a Graphic at default bounds, so whether its outline follows those bounds is part of shaping this.
+
+## Cancelled
+
+Dropped in a cut of the roadmap: the work is not going to be done under this record. Anything already landed stays in the repository; what was still open is not carried forward, and this record's last revision keeps the detail.
 
 ## Discussion
 
