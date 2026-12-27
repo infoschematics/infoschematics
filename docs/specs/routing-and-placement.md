@@ -108,14 +108,6 @@ _Verify:_ nudge an artefact once with the grid active and read the authored coor
 
 _Evidence:_ grid projection in `packages/view-studio/src/app/editor/use-editor.ts` and `minimumPortGap` in `packages/view-model/src/ports.ts`.
 
-### ROUTE-011 — ~~Alignment guides come from the scene~~ (deprecated)
-
-Withdrawn when guide snapping was removed, leaving the grid as the only thing a placement is drawn towards (INFOSCHEMATICS-TOOL-101). The serial stays claimed.
-
-### ROUTE-012 — ~~Each axis snaps independently~~ (deprecated)
-
-Withdrawn with ROUTE-011 when guide snapping was removed (INFOSCHEMATICS-TOOL-101). The serial stays claimed.
-
 ### ROUTE-013 — A flow label belongs to its route
 
 A flow-label position MUST be represented as a share of route length rather than as a free coordinate. Projecting a loose point onto a route MUST return the nearest point on one of its runs.
@@ -221,6 +213,10 @@ _Conformance:_ conforming
 _Verify:_ `scripts/visual-treatment-parity.test.ts` — "keeps a Region label legible under a route that crosses its band, in both renderers", which drives a Flow down the middle of a boundary-mounted label and a plain one, compares both renderers' clearance bands, and asserts the labels are drawn after the routes. Inspect a translucent or overlapping Region in a browser and static SVG for a seamless underlying surface.
 
 _Evidence:_ `regionGeometry` resolves the shared `labelBacking` band (`packages/view-model/src/region-geometry.ts`); Canvas and static SVG use it to mask Flow strokes beneath labels and draw the labels after Flows (`packages/view-canvas/src/InfoschematicDiagram.tsx`, `packages/render-svg/src/index.ts`). `scripts/visual-treatment-parity.test.ts` checks both masks and the crossing route.
+
+## Reserved
+
+- ROUTE-011, ROUTE-012
 
 ## Gaps
 
